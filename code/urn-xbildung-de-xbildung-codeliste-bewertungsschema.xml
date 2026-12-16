@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gc:CodeList xmlns:gc="http://docs.oasis-open.org/codelist/ns/genericode/1.0/"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xmlns:xoev-cl-4="http://xoev.de/schemata/genericode/4">
+   <Annotation>
+      <Description>
+         <xoev-cl-4:shortName>Bewertungsschema</xoev-cl-4:shortName>
+         <xoev-cl-4:codelistDescription>Codeliste für die bekannten und im XBildungs-Kontext verwendeten Bewertungsschemata. Link zur Website: https://www.xrepository.de/details/urn:xbildung-de:xbildung:codeliste:bewertungsschema</xoev-cl-4:codelistDescription>
+         <xoev-cl-4:agencyShortName>XBildung.de</xoev-cl-4:agencyShortName>
+         <xoev-cl-4:versionDescription>Für diese Codeliste ist folgende Aufbauvorschrift zu beachten: http://xbildung.de/def/code/xbildung/bewertungsschema/{ISO3166-Alpha2}_{Hrsg}_{Kontext}_{schlechtesteBewertung}_{bestandenAbBewertung}_{besteBewertung}</xoev-cl-4:versionDescription>
+         <xoev-cl-4:versionHandbook>1.2</xoev-cl-4:versionHandbook>
+         <xoev-cl-4:changes>&lt;para&gt;Mit der Veränderung vom Codelistentyp 1 auf Codelistentyp 3 wurde das URI-Konzept der Code-URI dahingehend angepasst, dass die Version aus der URI entfernt wurde und die Reihenfolge zunächst den Artefakttyp (code) und danach den Herausgeber nennt.&lt;/para&gt;
+&lt;para&gt;Durch diese Änderung ändert sich die Aufbauvorschrift der Codeliste wie folgt:&lt;/para&gt; &lt;para&gt;http://xbildung.de/def/code/xbildung/bewertungsschema/{ISO3166-Alpha2}_{Hrsg}_{Kontext}_{schlechtesteBewertung}_{bestandenAbBewertung}_{besteBewertung}&lt;/para&gt;</xoev-cl-4:changes>
+      </Description>
+   </Annotation>
+   <Identification>
+      <ShortName>Bewertungsschema-Codes</ShortName>
+      <LongName>Bewertungsschema</LongName>
+      <Version>2027-01-01</Version>
+      <CanonicalUri>urn:xbildung-de:xbildung:codeliste:bewertungsschema</CanonicalUri>
+      <CanonicalVersionUri>urn:xbildung-de:xbildung:codeliste:bewertungsschema_2027-01-01</CanonicalVersionUri>
+      <Agency>
+         <LongName>XBildung</LongName>
+      </Agency>
+   </Identification>
+   <ColumnSet>
+      <Column Id="code" Use="required">
+         <ShortName>code</ShortName>
+         <Data Type="string"/>
+      </Column>
+      <Column Id="description-de-DE" Use="optional">
+         <ShortName>description-de-DE</ShortName>
+         <LongName>Beschreibung</LongName>
+         <Data Type="string" Lang="de-DE"/>
+      </Column>
+      <Column Id="seeAlso" Use="optional">
+         <ShortName>seeAlso</ShortName>
+         <LongName>Weitere Informationen (Webseite)</LongName>
+         <Data Type="string"/>
+      </Column>
+      <Key Id="codeKey">
+         <Annotation>
+            <AppInfo>
+               <xoev-cl-4:recommendedKeyColumn/>
+            </AppInfo>
+         </Annotation>
+         <ShortName>codeKey</ShortName>
+         <ColumnRef Ref="code"/>
+      </Key>
+   </ColumnSet>
+   <SimpleCodeList>
+      <Row>
+         <Value ColumnRef="code">
+            <SimpleValue>http://xbildung.de/def/code/xbildung/bewertungsschema/de_bmj_juristischepruefung_00_04_18</SimpleValue>
+         </Value>
+         <Value ColumnRef="description-de-DE">
+            <SimpleValue>Verordnung über eine Noten- und Punkteskala für die erste und zweite juristische Prüfung vom 3. Dezember 1981 (BGBl. I S. 1243), die durch Artikel 209 Absatz 4 des Gesetzes vom 19. April 2006 (BGBl. I S. 866) geändert worden ist. Es werden mindestens 4 Punkte zum Bestehen benötigt. Maximal möglich sind 18 Punkte.</SimpleValue>
+         </Value>
+         <Value ColumnRef="seeAlso">
+            <SimpleValue>https://www.gesetze-im-internet.de/jurprnotskv/BJNR012430981.html</SimpleValue>
+         </Value>
+      </Row>
+      <Row>
+         <Value ColumnRef="code">
+            <SimpleValue>http://xbildung.de/def/code/xbildung/bewertungsschema/de_kmk_abitur_000_100_300</SimpleValue>
+         </Value>
+         <Value ColumnRef="description-de-DE">
+            <SimpleValue>Notensystem der KMK aus dem Jahre 1972, verwendet im Block II des Abiturzeugnisses. Es werden mindestens 100 Punkte zum Bestehen benötigt. Maximal möglich sind 300 Punkte.</SimpleValue>
+         </Value>
+         <Value ColumnRef="seeAlso">
+            <SimpleValue>http://www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/1972/1972_07_07-VB-gymnasiale-Oberstufe-Abiturpruefung.pdf</SimpleValue>
+         </Value>
+      </Row>
+      <Row>
+         <Value ColumnRef="code">
+            <SimpleValue>http://xbildung.de/def/code/xbildung/bewertungsschema/de_kmk_abitur_000_200_600</SimpleValue>
+         </Value>
+         <Value ColumnRef="description-de-DE">
+            <SimpleValue>Notensystem der KMK aus dem Jahre 1972, verwendet im Block I des Abiturzeugnisses. Es werden mindestens 200 Punkte zum Bestehen benötigt. Maximal möglich sind 600 Punkte.</SimpleValue>
+         </Value>
+         <Value ColumnRef="seeAlso">
+            <SimpleValue>http://www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/1972/1972_07_07-VB-gymnasiale-Oberstufe-Abiturpruefung.pdf</SimpleValue>
+         </Value>
+      </Row>
+      <Row>
+         <Value ColumnRef="code">
+            <SimpleValue>http://xbildung.de/def/code/xbildung/bewertungsschema/de_kmk_abitur_000_280_840</SimpleValue>
+         </Value>
+         <Value ColumnRef="description-de-DE">
+            <SimpleValue>Notensystem der KMK aus dem Jahre 1972, verwendet für die Gesamtqualifikation des Abiturzeugnisses. Es werden mindestens 280 Punkte zum Bestehen benötigt. Maximal möglich sind 840 Punkte.</SimpleValue>
+         </Value>
+         <Value ColumnRef="seeAlso"/>
+      </Row>
+      <Row>
+         <Value ColumnRef="code">
+            <SimpleValue>http://xbildung.de/def/code/xbildung/bewertungsschema/de_kmk_abitur_000_300_900</SimpleValue>
+         </Value>
+         <Value ColumnRef="description-de-DE">
+            <SimpleValue>Notensystem der KMK aus dem Jahre 1972, verwendet für die Gesamtqualifikation des Abiturzeugnisses. Es werden mindestens 300 Punkte zum Bestehen benötigt. Maximal möglich sind 900 Punkte.</SimpleValue>
+         </Value>
+         <Value ColumnRef="seeAlso">
+            <SimpleValue>http://www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/1972/1972_07_07-VB-gymnasiale-Oberstufe-Abiturpruefung.pdf</SimpleValue>
+         </Value>
+      </Row>
+      <Row>
+         <Value ColumnRef="code">
+            <SimpleValue>http://xbildung.de/def/code/xbildung/bewertungsschema/de_kmk_abitur_00_05_15</SimpleValue>
+         </Value>
+         <Value ColumnRef="description-de-DE">
+            <SimpleValue>Notensystem der KMK aus dem Jahre 1972, verwendet für Leistungen aus der Qualifkationsphase. Es werden in einem Kurs mindestens 5 Punkte zum Bestehen benötigt. Maximal möglich sind 15 Punkte.</SimpleValue>
+         </Value>
+         <Value ColumnRef="seeAlso">
+            <SimpleValue>http://www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/1972/1972_07_07-VB-gymnasiale-Oberstufe-Abiturpruefung.pdf</SimpleValue>
+         </Value>
+      </Row>
+      <Row>
+         <Value ColumnRef="code">
+            <SimpleValue>http://xbildung.de/def/code/xbildung/bewertungsschema/de_kmk_alternativehochschulnote_F_D_A</SimpleValue>
+         </Value>
+         <Value ColumnRef="description-de-DE">
+            <SimpleValue>Alternative Ausprägung der Hochschulnote, welche zusätzlich bzw. anstatt der in Deutschland gängigen Note angegeben werden kann. Es wird davon ausgegangen, dass die Noten hierbei als A, B, C, D, E und F ausgewiesen werden und ggf. bei einem Datenaustausch zwischen Hochschulen nach der modifizierten bayerischen Formel umgerechnet werden müsste.</SimpleValue>
+         </Value>
+         <Value ColumnRef="seeAlso">
+            <SimpleValue>https://www.kmk.org/fileadmin/pdf/ZAB/Hochschulzugang_Beschluesse_der_KMK/GesNot05.pdf</SimpleValue>
+         </Value>
+      </Row>
+      <Row>
+         <Value ColumnRef="code">
+            <SimpleValue>http://xbildung.de/def/code/xbildung/bewertungsschema/de_kmk_hochschulnote_5_4_1</SimpleValue>
+         </Value>
+         <Value ColumnRef="description-de-DE">
+            <SimpleValue>Notensystem der KMK aus dem Jahre 2003, verwendet für die Bewertung von Leistungen erbracht im Verlauf des Hochschulstudiums. Es wird mindestens eine 4 zum Bestehen benötigt. Maximal möglich ist eine 1.</SimpleValue>
+         </Value>
+         <Value ColumnRef="seeAlso">
+            <SimpleValue>https://www.kmk.org/fileadmin/veroeffentlichungen_beschluesse/2003/2003_10_10-Laendergemeinsame-Strukturvorgaben.pdf</SimpleValue>
+         </Value>
+      </Row>
+      <Row>
+         <Value ColumnRef="code">
+            <SimpleValue>http://xbildung.de/def/code/xbildung/bewertungsschema/de_kmk_schulnote_6_4_1</SimpleValue>
+         </Value>
+         <Value ColumnRef="description-de-DE">
+            <SimpleValue>Notensystem der KMK für die Bewertung von Leistungen erbracht im Verlauf der Primar- und Sekundarstufe. Es wird mindestens eine 4 zum Bestehen benötigt. Maximal möglich ist eine 1.</SimpleValue>
+         </Value>
+         <Value ColumnRef="seeAlso">
+            <SimpleValue>https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2020/2020_10_15-Laendervereinbarung-gemeinsame-Grundstruktur.pdf</SimpleValue>
+         </Value>
+      </Row>
+   </SimpleCodeList>
+</gc:CodeList>

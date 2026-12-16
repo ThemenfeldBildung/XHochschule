@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gc:CodeList xmlns:gc="http://docs.oasis-open.org/codelist/ns/genericode/1.0/"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xmlns:xoev-cl-4="http://xoev.de/schemata/genericode/4">
+   <Annotation>
+      <Description>
+         <xoev-cl-4:shortName>Lernzeitmodell</xoev-cl-4:shortName>
+         <xoev-cl-4:codelistDescription>Diese Codeliste enthält mögliche Ausprägungen von Lernzeitmodellen. Link zur Website: https://www.xrepository.de/details/urn:xbildung-de:xbildung:codeliste:lernzeitmodell</xoev-cl-4:codelistDescription>
+         <xoev-cl-4:agencyShortName>XBildung.de</xoev-cl-4:agencyShortName>
+         <xoev-cl-4:versionDescription>Diese Codeliste enthält mögliche Ausprägungen von Lernzeitmodellen. Sie wurde mit den Stakeholdern von XBildung und seinen Teilmodulen gemäß den Bedarfen für die jeweiligen Anwendungsfälle erstellt und deckt sich in Teilen mit Einträgen der Liste der Lernzeitmodelle des European Learning Model (ELM). ELM Liste der Lernzeitmodelle: https://op.europa.eu/de/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/learning-schedule Die Liste wurde um die Werte "Wert nicht bekannt" und "Wert nicht in Liste" erweitert.</xoev-cl-4:versionDescription>
+         <xoev-cl-4:versionHandbook>1.2</xoev-cl-4:versionHandbook>
+         <xoev-cl-4:changes>&lt;para&gt;Mit der Veränderung vom Codelistentyp 1 auf Codelistentyp 3 wurde das URI-Konzept der Code-URI dahingehend angepasst, dass die Version aus der URI entfernt wurde und die Reihenfolge zunächst den Artefakttyp (code) und danach den Herausgeber nennt.&lt;/para&gt;
+&lt;para&gt;Mit dieser Version wurde der Wert "Berufsintegrierendes Duales Studium" ergänzt. Der Wert "Dual (ausbildungsintegriert)" wurde zu "Ausbildungsintegrierendes Duales Studium" umbenannt. Der Wert "Dual (praxisintegriert)" wurde entfernt und durch die folgenden zwei Werte ersetzt: "Praxisintegrierendes Duales Studium (angestrebter erster akademischer Asbchluss)" und "Praxisintegrierendes Duales Studium (weiterer Abschluss)".&lt;/para&gt;</xoev-cl-4:changes>
+      </Description>
+   </Annotation>
+   <Identification>
+      <ShortName>Lernzeitmodell-Codes</ShortName>
+      <LongName>Lernzeitmodell</LongName>
+      <Version>2027-01-01</Version>
+      <CanonicalUri>urn:xbildung-de:xbildung:codeliste:lernzeitmodell</CanonicalUri>
+      <CanonicalVersionUri>urn:xbildung-de:xbildung:codeliste:lernzeitmodell_2027-01-01</CanonicalVersionUri>
+      <Agency>
+         <LongName>XBildung</LongName>
+      </Agency>
+   </Identification>
+   <ColumnSet>
+      <Column Id="code" Use="required">
+         <ShortName>code</ShortName>
+         <Data Type="string"/>
+      </Column>
+      <Column Id="description-de-DE" Use="optional">
+         <ShortName>description-de-DE</ShortName>
+         <LongName>Lernzeitmodell</LongName>
+         <Data Type="string" Lang="de-DE"/>
+      </Column>
+      <Column Id="mapping-ELMLearningScheduleType" Use="optional">
+         <ShortName>mapping-ELMLearningScheduleType</ShortName>
+         <LongName>ELM Lernzeitmodell</LongName>
+         <Data Type="string" Lang="de-DE"/>
+      </Column>
+      <Key Id="codeKey">
+         <Annotation>
+            <AppInfo>
+               <xoev-cl-4:recommendedKeyColumn/>
+            </AppInfo>
+         </Annotation>
+         <ShortName>codeKey</ShortName>
+         <ColumnRef Ref="code"/>
+      </Key>
+   </ColumnSet>
+   <SimpleCodeList>
+      <Row>
+         <Value ColumnRef="code">
+            <SimpleValue>http://xbildung.de/def/code/xbildung/lernzeitmodell/dual_ausbildungsintegrierend</SimpleValue>
+         </Value>
+         <Value ColumnRef="description-de-DE">
+            <SimpleValue>Ausbildungsintegrierendes Duales Studium</SimpleValue>
+         </Value>
+         <Value ColumnRef="mapping-ELMLearningScheduleType"/>
+      </Row>
+      <Row>
+         <Value ColumnRef="code">
+            <SimpleValue>http://xbildung.de/def/code/xbildung/lernzeitmodell/dual_berufsintegrierend</SimpleValue>
+         </Value>
+         <Value ColumnRef="description-de-DE">
+            <SimpleValue>Berufsintegrierendes Duales Studium</SimpleValue>
+         </Value>
+         <Value ColumnRef="mapping-ELMLearningScheduleType"/>
+      </Row>
+      <Row>
+         <Value ColumnRef="code">
+            <SimpleValue>http://xbildung.de/def/code/xbildung/lernzeitmodell/dual_praxisintegrierend_erster_abschluss</SimpleValue>
+         </Value>
+         <Value ColumnRef="description-de-DE">
+            <SimpleValue>Praxisintegrierendes Duales Studium (angestrebter erster akademischer Abschluss)</SimpleValue>
+         </Value>
+         <Value ColumnRef="mapping-ELMLearningScheduleType"/>
+      </Row>
+      <Row>
+         <Value ColumnRef="code">
+            <SimpleValue>http://xbildung.de/def/code/xbildung/lernzeitmodell/dual_praxisintegrierend_weiterer_abschluss</SimpleValue>
+         </Value>
+         <Value ColumnRef="description-de-DE">
+            <SimpleValue>Praxisintegrierendes Duales Studium (weiterer Abschluss)</SimpleValue>
+         </Value>
+         <Value ColumnRef="mapping-ELMLearningScheduleType"/>
+      </Row>
+      <Row>
+         <Value ColumnRef="code">
+            <SimpleValue>http://xbildung.de/def/code/xbildung/lernzeitmodell/teilzeit</SimpleValue>
+         </Value>
+         <Value ColumnRef="description-de-DE">
+            <SimpleValue>Teilzeit</SimpleValue>
+         </Value>
+         <Value ColumnRef="mapping-ELMLearningScheduleType">
+            <SimpleValue>https://publications.europa.eu/resource/authority/snb/learning-schedule/f230bae523</SimpleValue>
+         </Value>
+      </Row>
+      <Row>
+         <Value ColumnRef="code">
+            <SimpleValue>http://xbildung.de/def/code/xbildung/lernzeitmodell/vollzeit</SimpleValue>
+         </Value>
+         <Value ColumnRef="description-de-DE">
+            <SimpleValue>Vollzeit</SimpleValue>
+         </Value>
+         <Value ColumnRef="mapping-ELMLearningScheduleType">
+            <SimpleValue>https://publications.europa.eu/resource/authority/snb/learning-schedule/72a0ab92fa</SimpleValue>
+         </Value>
+      </Row>
+      <Row>
+         <Value ColumnRef="code">
+            <SimpleValue>http://xbildung.de/def/code/xbildung/lernzeitmodell/~wert_nicht_bekannt</SimpleValue>
+         </Value>
+         <Value ColumnRef="description-de-DE">
+            <SimpleValue>Wert nicht bekannt</SimpleValue>
+         </Value>
+         <Value ColumnRef="mapping-ELMLearningScheduleType"/>
+      </Row>
+      <Row>
+         <Value ColumnRef="code">
+            <SimpleValue>http://xbildung.de/def/code/xbildung/lernzeitmodell/~wert_nicht_in_liste</SimpleValue>
+         </Value>
+         <Value ColumnRef="description-de-DE">
+            <SimpleValue>Wert nicht in Liste</SimpleValue>
+         </Value>
+         <Value ColumnRef="mapping-ELMLearningScheduleType"/>
+      </Row>
+   </SimpleCodeList>
+</gc:CodeList>
