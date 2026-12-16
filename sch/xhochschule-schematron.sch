@@ -1,4 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <sch:schema xmlns:sch="http://purl.oclc.org/dsdl/schematron"
             xmlns:xs="http://www.w3.org/2001/XMLSchema"
             queryBinding="xslt2">
@@ -15,14 +14,12 @@
            uri="urn:xoev-de:kosit:xoev:datentyp:din-spec-91379_2019-03"/>
    <sch:ns prefix="ds" uri="http://www.w3.org/2000/09/xmldsig#"/>
    <sch:ns prefix="gml" uri="http://www.opengis.net/gml/3.2"/>
-   <sch:ns prefix="xbd" uri="http://xbildung.de/def/xbildung/1.2/xsd"/>
-   <sch:ns prefix="xhs" uri="http://xhochschule.de/def/xhochschule/1.2/xsd"/>
+   <sch:ns prefix="xbd" uri="http://xbildung.de/def/xbildung/1.3/xsd"/>
+   <sch:ns prefix="xhs" uri="http://xhochschule.de/def/xhochschule/1.3/xsd"/>
    <sch:ns prefix="xml" uri="http://www.w3.org/XML/1998/namespace"/>
    <sch:ns prefix="xoev-code" uri="http://xoev.de/schemata/code/1_0"/>
    <sch:ns prefix="xoev-lc" uri="http://xoev.de/latinchars/1_1/datatypes"/>
-   <sch:pattern>
-      <!--Abstrakte Regeln-->
-      <!-- /Data/XHochschule/Baukasten/Leistung -->
+   <sch:pattern><!--Abstrakte Regeln--><!-- /Data/XHochschule/Baukasten/Leistung -->
       <sch:rule id="rule-SCH-XHS-0018-Benotungsschema" abstract="true">
          <sch:assert id="SCH-XHS-0018-Benotungsschema"
                      test="(matches(., '^(6([,.]0)?|([1-5]([,.]\d+)))|[A-F][+-]?$'))">XHS-0018 Im Feld Note dürfen nur die folgenden Formate angegeben werden: 1. 'Zahl-Komma-Zahl' Beispiel "2,6" oder 2. 'Buchstabe A-F (+/-)' Beispiel "A" oder "A+".</sch:assert>
@@ -80,11 +77,25 @@
          <sch:assert id="SCH-XHS-0030-WertNichtInListeLeistungsbenotungsstatus"
                      test="(exists(*:nichtGelisteterWert) and ends-with(*:code/code/text(), 'wert_nicht_in_liste')) or (not(exists(*:nichtGelisteterWert)) and not(ends-with(*:code/code/text(), 'wert_nicht_in_liste')))">XHS-0030 Wenn der Wert der Codeliste Leistungsbenotungsstatus '~wert_nicht_in_liste' ist, muss das Freitextfeld 'nichtGelisteterWert' angegeben werden. Ansonsten darf das Freitextfeld 'nichtGelisteterWert' nicht angegeben werden.</sch:assert>
       </sch:rule>
+      <!-- /Data/XHochschule/Baukasten/Anonymous/BAfoeGbescheinigungP9/angabenZumStudiumBAfoeGP9 -->
+      <sch:rule id="rule-SCH-XHS-0010-LernzeitmodellVollOderTeilzeit" abstract="true">
+         <sch:assert id="SCH-XHS-0010-LernzeitmodellVollOderTeilzeit"
+                     test="ends-with(*:code/code/text(),'/vollzeit') or ends-with(*:code/code/text(),'/teilzeit')">XHS-0010 Das Lernzeitmodell muss in der Bescheinigung nach BaföG § 9 die Ausprägung 'Teilzeit' oder 'Vollzeit' haben.</sch:assert>
+      </sch:rule>
       <!-- /Data/XHochschule/Baukasten/Anonymous/beurlaubungsstatus -->
       <sch:rule id="rule-SCH-XHS-0015-WertNichtInListeBeurlaubungsstatus"
                 abstract="true">
          <sch:assert id="SCH-XHS-0015-WertNichtInListeBeurlaubungsstatus"
                      test="(exists(*:nichtGelisteterWert) and ends-with(*:code/code/text(), 'wert_nicht_in_liste')) or (not(exists(*:nichtGelisteterWert)) and not(ends-with(*:code/code/text(), 'wert_nicht_in_liste')))">XHS-0015 Wenn der Wert der Codeliste Beurlaubungsstatus '~wert_nicht_in_liste' ist, muss das Freitextfeld 'nichtGelisteterWert' angegeben werden. Ansonsten darf das Freitextfeld 'nichtGelisteterWert' nicht angegeben werden.</sch:assert>
+      </sch:rule>
+      <!-- /Data/XHochschule/Bildungsnachweise/diplomaSupplement -->
+      <sch:rule id="rule-SCH-XHS-0033-lernergebnisseImDS" abstract="true">
+         <sch:assert id="SCH-XHS-0033-lernergebnisseImDS"
+                     test="(exists(*:beschreibung) or exists(*:beschreibungAlsHTML))&#xA;and empty(*:umfangInSWS)&#xA;and empty(*:modulbeschreibungNachKMK)&#xA;and empty(*:versionDesModulhandbuchs)">XHS-0033 Im Feld 'lernergebnisse' muss entweder 'beschreibung' oder 'beschreibungAlsHTML' angegeben werden. Die Felder 'umfangInSWS', 'modulbeschreibungNachKMK' und 'versionDesModulhandbuchs' dürfen im Diploma Supplement nicht angegeben werden.</sch:assert>
+      </sch:rule>
+      <sch:rule id="rule-SCH-XHS-0034-geburtsdatumImDS" abstract="true">
+         <sch:assert id="SCH-XHS-0034-geburtsdatumImDS"
+                     test="exists(*:studierende/*:geburt/*:datum)">XHS-0034 Im Diploma Supplement muss das Geburtsdatum der studierenden Person angegeben werden.</sch:assert>
       </sch:rule>
       <!-- /Data/XHochschule/Bescheinigungen/exmatrikulationsbescheinigung -->
       <sch:rule id="rule-SCH-XHS-0000-KeineLeerenElemente" abstract="true">
@@ -100,11 +111,6 @@
                 abstract="true">
          <sch:assert id="SCH-XHS-0019-BenotungsschemaGesamtnoteundAbschlussarbeit"
                      test="(matches(., '^(6([,.]0)?|([1-5]([,.]\d+)))|[A-F][+-]?$'))">XHS-0019 Im Feld Note dürfen nur die folgenden Formate angegeben werden: 1. 'Zahl-Komma-Zahl' Beispiel "2,6" oder 2. 'Buchstabe A-F (+/-)' Beispiel "A" oder "A+".</sch:assert>
-      </sch:rule>
-      <!-- /Data/XHochschule/Bescheinigungen/immatrikulationsbescheinigungBAfoeGP9 -->
-      <sch:rule id="rule-SCH-XHS-0010-LernzeitmodellVollOderTeilzeit" abstract="true">
-         <sch:assert id="SCH-XHS-0010-LernzeitmodellVollOderTeilzeit"
-                     test="ends-with(*:code/code/text(),'/vollzeit') or ends-with(*:code/code/text(),'/teilzeit')">XHS-0010 Das Lernzeitmodell muss in der Immatrikulationsbescheinigung nach BaföG § 9 die Ausprägung 'Teilzeit' oder 'Vollzeit' haben.</sch:assert>
       </sch:rule>
       <!-- /Data/XHochschule/Baukasten/Anonymous/immatrikulationsstatus -->
       <sch:rule id="rule-SCH-XHS-0016-WertNichtInListeImmatrikulationsstatus"
@@ -133,25 +139,11 @@
          <sch:assert id="SCH-XHS-0014-WertNichtInListeLernzeitmodell"
                      test="(exists(*:nichtGelisteterWert) and ends-with(*:code/code/text(), 'wert_nicht_in_liste')) or (not(exists(*:nichtGelisteterWert)) and not(ends-with(*:code/code/text(), 'wert_nicht_in_liste')))">XHS-0014 Wenn der Wert der Codeliste Lernzeitmodell '~wert_nicht_in_liste' ist, muss das Freitextfeld 'nichtGelisteterWert' angegeben werden. Ansonsten darf das Freitextfeld 'nichtGelisteterWert' nicht angegeben werden.</sch:assert>
       </sch:rule>
-      <!-- /Data/XHochschule/Bescheinigungen/rentenbescheinigung -->
-      <sch:rule id="rule-SCH-XHS-0001-WennBeurlaubtDannBeurlaubungsgrund"
-                abstract="true">
-         <sch:assert id="SCH-XHS-0001-WennBeurlaubtDannBeurlaubungsgrund"
-                     test="if (*:beurlaubungsstatus/code/code = 'http://xhochschule.de/def/xhochschule/1.0/code/beurlaubungsstatus/beurlaubt') then exists(*:beurlaubungsgrund) else empty(*:beurlaubungsgrund)">XHS-0001 Wenn und nur wenn der Beurlaubungsstatus 'beurlaubt' ist, darf der Beurlaubungsgrund angegeben werden.</sch:assert>
-      </sch:rule>
-      <sch:rule id="rule-SCH-XHS-0032-keinAblaufdatumRentenversicherungsnummer"
-                abstract="true">
-         <sch:assert id="SCH-XHS-0032-keinAblaufdatumRentenversicherungsnummer"
-                     test="not(exists(*:rentenversicherungsnummer/gueltigkeit/ende))">XHS-0032 Die Rentenversicheurngsnummer ist ab Geburt ein Leben lang gültig. Das Ablaufdatum darf nicht angezeigt werden.</sch:assert>
-      </sch:rule>
       <!--Konkrete Regeln-->
       <sch:rule context="xhs:exmatrikulationsbescheinigung">
          <sch:extends rule="rule-SCH-XHS-0000-KeineLeerenElemente"/>
       </sch:rule>
-      <sch:rule context="xhs:rentenbescheinigung//xhs:studienabschnitt">
-         <sch:extends rule="rule-SCH-XHS-0001-WennBeurlaubtDannBeurlaubungsgrund"/>
-      </sch:rule>
-      <sch:rule context="xhs:immatrikulationsbescheinigungBAfoeGP9//xhs:lernzeitmodell">
+      <sch:rule context="xhs:BAfoeGBescheinigungP9//xhs:lernzeitmodell">
          <sch:extends rule="rule-SCH-XHS-0010-LernzeitmodellVollOderTeilzeit"/>
          <sch:extends rule="rule-SCH-XHS-0014-WertNichtInListeLernzeitmodell"/>
       </sch:rule>
@@ -176,9 +168,6 @@
       <sch:rule context="xhs:immatrikulationsbescheinigung//xhs:lernzeitmodell">
          <sch:extends rule="rule-SCH-XHS-0014-WertNichtInListeLernzeitmodell"/>
       </sch:rule>
-      <sch:rule context="xhs:rentenbescheinigung//xhs:lernzeitmodell">
-         <sch:extends rule="rule-SCH-XHS-0014-WertNichtInListeLernzeitmodell"/>
-      </sch:rule>
       <sch:rule context="xhs:studienverlaufsbescheinigung//xhs:lernzeitmodell">
          <sch:extends rule="rule-SCH-XHS-0014-WertNichtInListeLernzeitmodell"/>
       </sch:rule>
@@ -188,19 +177,10 @@
       <sch:rule context="xhs:immatrikulationsbescheinigung//xhs:beurlaubungsstatus">
          <sch:extends rule="rule-SCH-XHS-0015-WertNichtInListeBeurlaubungsstatus"/>
       </sch:rule>
-      <sch:rule context="xhs:immatrikulationsbescheinigungBAfoeGP9//xhs:beurlaubungsstatus">
-         <sch:extends rule="rule-SCH-XHS-0015-WertNichtInListeBeurlaubungsstatus"/>
-      </sch:rule>
-      <sch:rule context="xhs:rentenbescheinigung//xhs:beurlaubungsstatus">
-         <sch:extends rule="rule-SCH-XHS-0015-WertNichtInListeBeurlaubungsstatus"/>
-      </sch:rule>
       <sch:rule context="xhs:studienverlaufsbescheinigung//xhs:beurlaubungsstatus">
          <sch:extends rule="rule-SCH-XHS-0015-WertNichtInListeBeurlaubungsstatus"/>
       </sch:rule>
       <sch:rule context="xhs:immatrikulationsbescheinigung//xhs:immatrikulationsstatus">
-         <sch:extends rule="rule-SCH-XHS-0016-WertNichtInListeImmatrikulationsstatus"/>
-      </sch:rule>
-      <sch:rule context="xhs:immatrikulationsbescheinigungBAfoeGP9//xhs:immatrikulationsstatus">
          <sch:extends rule="rule-SCH-XHS-0016-WertNichtInListeImmatrikulationsstatus"/>
       </sch:rule>
       <sch:rule context="xhs:hochschulabschlusszeugnis//xhs:lateinischeEhrenbezeichnung">
@@ -247,8 +227,17 @@
       <sch:rule context="xhs:transcriptOfRecords//xhs:leistungsbenotungsstatus">
          <sch:extends rule="rule-SCH-XHS-0030-WertNichtInListeLeistungsbenotungsstatus"/>
       </sch:rule>
-      <sch:rule context="xhs:rentenbescheinigung">
-         <sch:extends rule="rule-SCH-XHS-0032-keinAblaufdatumRentenversicherungsnummer"/>
+      <sch:rule context="xhs:diplomaSupplement//xhs:lernergebnisse">
+         <sch:extends rule="rule-SCH-XHS-0033-lernergebnisseImDS"/>
+      </sch:rule>
+      <sch:rule context="xhs:hochschulabschlusszeugnis//xhs:lernergebnisse">
+         <sch:extends rule="rule-SCH-XHS-0033-lernergebnisseImDS"/>
+      </sch:rule>
+      <sch:rule context="xhs:diplomaSupplement//xhs:studierende">
+         <sch:extends rule="rule-SCH-XHS-0034-geburtsdatumImDS"/>
+      </sch:rule>
+      <sch:rule context="xhs:hochschulabschlusszeugnis//xhs:studierende">
+         <sch:extends rule="rule-SCH-XHS-0034-geburtsdatumImDS"/>
       </sch:rule>
    </sch:pattern>
 </sch:schema>
