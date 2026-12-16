@@ -29,6 +29,42 @@
          </row>
          <row>
             <entry align="left">
+               <para>BAfoeGBescheinigungP48</para>
+            </entry>
+            <entry><para>Diese Bescheinigung enthält die Angaben zur Leistungsbescheinigung nach § 48 BAföG. 
+
+Anwendungsfall: "Der Studierende belegt den regelgerechten Fortgang seines Studiums ab dem 5. Fachsemester mit der Leistungsbescheinigung nach §48 BAföG, um die staatliche Studienfinanzierung weiterhin zu erhalten. 
+
+Auf Anfrage des Studierenden stellt die Hochschule eine Leistungsbescheinigung nach §48 BAföG aus. Der Studierende reicht diese beim zuständigen Amt für Ausbildungsförderung ein. "
+
+Die Bescheinigung folgt den Vorgaben des Formblatts <link xlink:href="https://www.xn--bafg-7qa.de/bafoeg/shareddocs/downloads/formblaetter/v2025/formblatt_5.pdf?__blob=publicationFile">05 – Leistungsbescheinigung nach § 48 BAföG</link>
+
+</para></entry>
+            <entry align="center">
+               <xref role="Seite"
+                     linkend="XHochschule.Bescheinigungen.BAfoeGBescheinigungP48"/>
+            </entry>
+         </row>
+         <row>
+            <entry align="left">
+               <para>BAfoeGBescheinigungP9</para>
+            </entry>
+            <entry><para>Diese Bescheinigung enthält die Angaben zur Bescheinigung nach § 9 BAföG. 
+
+Anwendungsfall: Der Studierende beantragt zum ersten Mal eine staatliche Studienfinanzierung. 
+
+Auf Anfrage des Studierenden stellt die Hochschule eine Bescheinigung nach §9 BAföG aus. Der Studierende reicht diese zusammen mit dem BAföG-Antrag beim zuständigen Amt für Ausbildungsförderung ein. 
+
+Die Bescheinigung folgt den Vorgaben des Formblatts <link xlink:href="https://www.xn--bafg-7qa.de/bafoeg/shareddocs/downloads/formblaetter/v2025/formblatt_2.pdf?">02 – Bescheinigung nach § 9 BAföG</link>
+
+</para></entry>
+            <entry align="center">
+               <xref role="Seite"
+                     linkend="XHochschule.Bescheinigungen.BAfoeGBescheinigungP9"/>
+            </entry>
+         </row>
+         <row>
+            <entry align="left">
                <para>exmatrikulationsbescheinigung</para>
             </entry>
             <entry><para>Exmatrikulationsbescheinigung, die für einen Studienplatzwechsel benötigt wird. Diese enthält üblicherweise Angaben zum Zeitraum des Studiums und dem Datum der Exmatrikulation.</para></entry>
@@ -49,19 +85,17 @@
          </row>
          <row>
             <entry align="left">
-               <para>immatrikulationsbescheinigungBAfoeGP9</para>
-            </entry>
-            <entry><para>Eine Bescheinigung, die Angaben enthält, um die Immatrikulation eines Studierenden an einer Hochschule nach den Vorgaben von BAföG §9 nachzuweisen.</para></entry>
-            <entry align="center">
-               <xref role="Seite"
-                     linkend="XHochschule.Bescheinigungen.immatrikulationsbescheinigungBAfoeGP9"/>
-            </entry>
-         </row>
-         <row>
-            <entry align="left">
                <para>rentenbescheinigung</para>
             </entry>
-            <entry><para>Bescheinigung zur Vorlage bei der Deutschen Rentenversicherung.</para></entry>
+            <entry><para>Diese Bescheinigung enthält die Angaben der Bescheinigung für Zwecke der gesetzlichen Rentenversicherung über Zeiten des Hochschulbesuchs gemäß DRV-Formular V0510.
+
+Anwendungsfall: Auf Anfrage der versicherten Person bescheinigt die Hochschule dieser Person die Zeiten ihres Hochschulbesuchs gemäß DRV-Formular V0510. Die versicherte Person reicht diese Bescheinigung bei der Deutschen Rentenversicherung (DRV) ein. 
+
+Hintergrund: Im Rahmen der "Rentenkontenklärung" lässt sich die versicherte Person Zeiten einer Schul-, Fachschul-, Fachhochschul- oder Hochschulausbildung nach dem vollendeten 17. Lebensjahr bescheinigen, damit diese als Anrechnungszeiten in der gesetzlichen Rentenversicherung berücksichtigt werden können.
+
+Die Bescheinigung folgt den Vorgaben des Formblatts <link xlink:href="https://www.deutsche-rentenversicherung.de/SharedDocs/Formulare/DE/_pdf/V0510">V0510 „Bescheinigung für Zwecke der gesetzlichen Rentenversicherung über Zeiten des Schulbesuchs, Fachschulbesuchs, Fachhochschulbesuchs oder Hochschulbesuchs“ </link>
+
+</para></entry>
             <entry align="center">
                <xref role="Seite" linkend="XHochschule.Bescheinigungen.rentenbescheinigung"/>
             </entry>

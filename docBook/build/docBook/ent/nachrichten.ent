@@ -1,4 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?><!ENTITY nachricht.diplomaSupplement "diplomaSupplement">
+<?xml version="1.0" encoding="UTF-8"?><!ENTITY nachricht.BAfoeGBescheinigungP48 "BAfoeGBescheinigungP48">
+                    <!ENTITY nachricht.title.BAfoeGBescheinigungP48 "BAfoeGBescheinigungP48">
+                    <!ENTITY nachricht.ref.BAfoeGBescheinigungP48 "<link linkend='XHochschule.Bescheinigungen.BAfoeGBescheinigungP48'>Nachricht BAfoeGBescheinigungP48</link>">
+                    <!ENTITY nachricht.BAfoeGBescheinigungP9 "BAfoeGBescheinigungP9">
+                    <!ENTITY nachricht.title.BAfoeGBescheinigungP9 "BAfoeGBescheinigungP9">
+                    <!ENTITY nachricht.ref.BAfoeGBescheinigungP9 "<link linkend='XHochschule.Bescheinigungen.BAfoeGBescheinigungP9'>Nachricht BAfoeGBescheinigungP9</link>">
+                    <!ENTITY nachricht.diplomaSupplement "diplomaSupplement">
                     <!ENTITY nachricht.title.diplomaSupplement "diplomaSupplement">
                     <!ENTITY nachricht.ref.diplomaSupplement "<link linkend='XHochschule.Bildungsnachweise.diplomaSupplement'>Nachricht diplomaSupplement</link>">
                     <!ENTITY nachricht.exmatrikulationsbescheinigung "exmatrikulationsbescheinigung">
@@ -10,9 +16,6 @@
                     <!ENTITY nachricht.immatrikulationsbescheinigung "immatrikulationsbescheinigung">
                     <!ENTITY nachricht.title.immatrikulationsbescheinigung "immatrikulationsbescheinigung">
                     <!ENTITY nachricht.ref.immatrikulationsbescheinigung "<link linkend='XHochschule.Bescheinigungen.immatrikulationsbescheinigung'>Nachricht immatrikulationsbescheinigung</link>">
-                    <!ENTITY nachricht.immatrikulationsbescheinigungBAfoeGP9 "immatrikulationsbescheinigungBAfoeGP9">
-                    <!ENTITY nachricht.title.immatrikulationsbescheinigungBAfoeGP9 "immatrikulationsbescheinigungBAfoeGP9">
-                    <!ENTITY nachricht.ref.immatrikulationsbescheinigungBAfoeGP9 "<link linkend='XHochschule.Bescheinigungen.immatrikulationsbescheinigungBAfoeGP9'>Nachricht immatrikulationsbescheinigungBAfoeGP9</link>">
                     <!ENTITY nachricht.rentenbescheinigung "rentenbescheinigung">
                     <!ENTITY nachricht.title.rentenbescheinigung "rentenbescheinigung">
                     <!ENTITY nachricht.ref.rentenbescheinigung "<link linkend='XHochschule.Bescheinigungen.rentenbescheinigung'>Nachricht rentenbescheinigung</link>">

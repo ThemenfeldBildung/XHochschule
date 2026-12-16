@@ -19,7 +19,7 @@
          </imageobject>
       </mediaobject>
    </figure>
-   <para>Dieser Typ  ist eine Erweiterung des Basistyps <emphasis role="codebf">NatuerlichePerson</emphasis> (siehe <xref linkend="XHochschule.Kernkomponenten.NatuerlichePerson" role="AS"/>).</para>
+   <para>Dieser Typ <emphasis role="codebf">Studierender</emphasis> ist eine Erweiterung des Basistyps <emphasis role="codebf">NatuerlichePerson</emphasis> (siehe <xref linkend="XHochschule.Kernkomponenten.NatuerlichePerson" role="AS"/>).</para>
    <informaltable xml:id="table.XHochschule.Baukasten.Studierender">
       <tgroup cols="11">
          <colspec colname="indent0" colnum="1" colwidth="5mm"/>

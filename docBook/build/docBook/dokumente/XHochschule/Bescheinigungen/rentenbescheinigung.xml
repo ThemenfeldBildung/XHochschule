@@ -7,19 +7,27 @@
          xml:lang="de"
          xml:id="XHochschule.Bescheinigungen.rentenbescheinigung">
    <title>rentenbescheinigung</title>
-   <subtitle>Nachricht: <emphasis role="codebf">rentenbescheinigung</emphasis>
-   </subtitle><para>Bescheinigung zur Vorlage bei der Deutschen Rentenversicherung.</para><figure xml:id="figure.XHochschule.Bescheinigungen.rentenbescheinigung">
+   <subtitle>Dokument: <emphasis role="codebf">rentenbescheinigung</emphasis>
+   </subtitle><para>Diese Bescheinigung enthält die Angaben der Bescheinigung für Zwecke der gesetzlichen Rentenversicherung über Zeiten des Hochschulbesuchs gemäß DRV-Formular V0510.
+
+Anwendungsfall: Auf Anfrage der versicherten Person bescheinigt die Hochschule dieser Person die Zeiten ihres Hochschulbesuchs gemäß DRV-Formular V0510. Die versicherte Person reicht diese Bescheinigung bei der Deutschen Rentenversicherung (DRV) ein. 
+
+Hintergrund: Im Rahmen der "Rentenkontenklärung" lässt sich die versicherte Person Zeiten einer Schul-, Fachschul-, Fachhochschul- oder Hochschulausbildung nach dem vollendeten 17. Lebensjahr bescheinigen, damit diese als Anrechnungszeiten in der gesetzlichen Rentenversicherung berücksichtigt werden können.
+
+Die Bescheinigung folgt den Vorgaben des Formblatts <link xlink:href="https://www.deutsche-rentenversicherung.de/SharedDocs/Formulare/DE/_pdf/V0510">V0510 „Bescheinigung für Zwecke der gesetzlichen Rentenversicherung über Zeiten des Schulbesuchs, Fachschulbesuchs, Fachhochschulbesuchs oder Hochschulbesuchs“ </link>
+
+</para><figure xml:id="figure.XHochschule.Bescheinigungen.rentenbescheinigung">
       <title>rentenbescheinigung</title>
       <mediaobject>
          <imageobject>
             <imagedata format="svg"
                        align="center"
-                       scale="110"
+                       scale="59"
                        fileref="../../../zeichnungen/XHochschule/Bescheinigungen/rentenbescheinigung.svg"/>
          </imageobject>
       </mediaobject>
    </figure>
-   <para>Diese Nachricht  ist eine Erweiterung des Basistyps <emphasis role="codebf">Dokument</emphasis> (siehe <xref linkend="XHochschule.Baukasten.Dokument" role="AS"/>).</para>
+   <para>Das Dokument <emphasis role="codebf">rentenbescheinigung</emphasis> ist eine Erweiterung des Basistyps <emphasis role="codebf">Dokument</emphasis> (siehe <xref linkend="XHochschule.Baukasten.Dokument" role="AS"/>).</para>
    <informaltable xml:id="table.XHochschule.Bescheinigungen.rentenbescheinigung">
       <tgroup cols="11">
          <colspec colname="indent0" colnum="1" colwidth="5mm"/>
@@ -49,85 +57,671 @@
          <tbody>
             <row>
                <entry namest="indent0" nameend="child">
-                  <emphasis role="bold">rentenversicherungsnummer</emphasis>
+                  <emphasis role="bold">versicherungsnummer</emphasis>
                </entry>
                <entry>
-                  <emphasis role="codebf">Identifikation</emphasis>
+                  <emphasis role="codebf">datatypeC</emphasis>
                </entry>
                <entry>
                   <emphasis role="bold">0..1</emphasis>
                </entry>
                <entry>
-                  <xref linkend="XHochschule.Kernkomponenten.Identifikation"
-                        role="AbschnittNummer"/>
+                  <xref linkend="externe.modelle.XOEV_Bibliothek" role="Quelle"/>
                </entry>
                <entry>
-                  <xref linkend="XHochschule.Kernkomponenten.Identifikation" role="Seitenzahl"/>
+                  <xref linkend="externe.modelle.XOEV_Bibliothek" role="Seitenzahl"/>
                </entry>
             </row>
             <row>
-               <entry namest="indent0" nameend="page"><para>Rentenversicherungsnummer der studierenden Person, der eine Bescheinigung ausgestellt wird.</para></entry>
+               <entry namest="indent0" nameend="page"><para>Versicherungsnummer der versicherten Person in der gesetzlichen Rentenversicherung</para></entry>
             </row>
             <row>
                <entry namest="indent0" nameend="child">
-                  <emphasis role="bold">studierender</emphasis>
+                  <emphasis role="bold">kennzeichen</emphasis>
                </entry>
                <entry>
-                  <emphasis role="codebf">Studierender</emphasis>
+                  <emphasis role="codebf">datatypeC</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">0..1</emphasis>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XOEV_Bibliothek" role="Quelle"/>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XOEV_Bibliothek" role="Seitenzahl"/>
+               </entry>
+            </row>
+            <row>
+               <entry namest="indent0" nameend="page"><para>Kennzeichen, soweit bekannt.</para></entry>
+            </row>
+            <row>
+               <entry namest="indent0" nameend="child">
+                  <emphasis role="bold">angabenZurPerson</emphasis>
+               </entry>
+               <entry/>
+               <entry>
+                  <emphasis role="bold">1</emphasis>
+               </entry>
+               <entry/>
+               <entry/>
+            </row>
+            <row>
+               <entry namest="indent0" nameend="page"><para>Angaben zur versicherten Person (Formblatt Ziffer 1).</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="child">
+                  <emphasis role="bold">name</emphasis>
+               </entry>
+               <entry/>
+               <entry>
+                  <emphasis role="bold">1</emphasis>
+               </entry>
+               <entry/>
+               <entry/>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="page"><para>Name der versicherten Person.</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="0"/>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent2" nameend="child">
+                  <emphasis role="bold">name</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">AllgemeinerName</emphasis>
                </entry>
                <entry>
                   <emphasis role="bold">1</emphasis>
                </entry>
                <entry>
-                  <xref linkend="XHochschule.Baukasten.Studierender" role="AbschnittNummer"/>
+                  <xref linkend="XHochschule.Kernkomponenten.AllgemeinerName"
+                        role="AbschnittNummer"/>
                </entry>
                <entry>
-                  <xref linkend="XHochschule.Baukasten.Studierender" role="Seitenzahl"/>
+                  <xref linkend="XHochschule.Kernkomponenten.AllgemeinerName" role="Seitenzahl"/>
                </entry>
             </row>
             <row>
-               <entry namest="indent0" nameend="page"><para>Beschreibung der empfangenden Person.</para></entry>
+               <entry rowsep="0" colsep="0"/>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent2" nameend="page"><para>Der Familienname ist der aktuelle Nachname einer Person und Ausdruck einer bestimmten Familienzugehörigkeit dieser Person.</para></entry>
             </row>
             <row>
-               <entry namest="indent0" nameend="child">
-                  <emphasis role="bold">ausstellendeHochschule</emphasis>
+               <entry rowsep="0" colsep="0"/>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent2" nameend="child">
+                  <emphasis role="bold">vorname</emphasis>
                </entry>
                <entry>
-                  <emphasis role="codebf">Hochschule</emphasis>
+                  <emphasis role="codebf">AllgemeinerName</emphasis>
                </entry>
                <entry>
                   <emphasis role="bold">1</emphasis>
                </entry>
                <entry>
-                  <xref linkend="XHochschule.Baukasten.Hochschule" role="AbschnittNummer"/>
-               </entry>
-               <entry>
-                  <xref linkend="XHochschule.Baukasten.Hochschule" role="Seitenzahl"/>
-               </entry>
-            </row>
-            <row>
-               <entry namest="indent0" nameend="page"><para>Hochschule, die die Bescheinigung ausstellt nach bundesweit einheitlicher Hochschulbezeichnung.</para></entry>
-            </row>
-            <row>
-               <entry namest="indent0" nameend="child">
-                  <emphasis role="bold">studienabschnitt</emphasis>
-               </entry>
-               <entry>
-                  <emphasis role="codebf">StudienabschnittAufzaehlung</emphasis> (Basistyp)</entry>
-               <entry>
-                  <emphasis role="bold">1..n</emphasis>
-               </entry>
-               <entry>
-                  <xref linkend="XHochschule.Baukasten.StudienabschnittAufzaehlung"
+                  <xref linkend="XHochschule.Kernkomponenten.AllgemeinerName"
                         role="AbschnittNummer"/>
                </entry>
                <entry>
-                  <xref linkend="XHochschule.Baukasten.StudienabschnittAufzaehlung"
+                  <xref linkend="XHochschule.Kernkomponenten.AllgemeinerName" role="Seitenzahl"/>
+               </entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="0"/>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent2" nameend="page"><para>Der Vorname ist der Name bzw. der Teil des Namens, der nicht die Zugehörigkeit zu einer Familie ausdrückt, sondern das Individuum innerhalb der Familie bezeichnet und dazu dient, es von anderen Familienmitgliedern zu unterscheiden.</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="0"/>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent2" nameend="child">
+                  <emphasis role="bold">namenszusatz</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">AllgemeinerName</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">0..1</emphasis>
+               </entry>
+               <entry>
+                  <xref linkend="XHochschule.Kernkomponenten.AllgemeinerName"
+                        role="AbschnittNummer"/>
+               </entry>
+               <entry>
+                  <xref linkend="XHochschule.Kernkomponenten.AllgemeinerName" role="Seitenzahl"/>
+               </entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="0"/>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent2" nameend="page"><para>Namenszusatz, zum Beispiel Freifrau, Graf.</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="0"/>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent2" nameend="child">
+                  <emphasis role="bold">vorsatzwort</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">AllgemeinerName</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">0..1</emphasis>
+               </entry>
+               <entry>
+                  <xref linkend="XHochschule.Kernkomponenten.AllgemeinerName"
+                        role="AbschnittNummer"/>
+               </entry>
+               <entry>
+                  <xref linkend="XHochschule.Kernkomponenten.AllgemeinerName" role="Seitenzahl"/>
+               </entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="0"/>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent2" nameend="page"><para>Vorsatzwort zum Namen, zum Beispiel von, van, de.</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="0"/>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent2" nameend="child">
+                  <emphasis role="bold">titel</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">AllgemeinerName</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">0..1</emphasis>
+               </entry>
+               <entry>
+                  <xref linkend="XHochschule.Kernkomponenten.AllgemeinerName"
+                        role="AbschnittNummer"/>
+               </entry>
+               <entry>
+                  <xref linkend="XHochschule.Kernkomponenten.AllgemeinerName" role="Seitenzahl"/>
+               </entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="0"/>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent2" nameend="page"><para>Ein Titel wird häufig im Zusammenhang mit Namen verwendet, ist aber  kein orginärer Bestandteil des Namens. Im Unterschied dazu gehören Adelstitel zum Familiennamen und sind daher in diesem Verständnis kein Titel. Zu den Titeln zählen beispielsweise akademische Grade, Dienst- und Amtsbezeichnungen oder militärische Ränge. Es können auch Titel übermittelt werden, die keine Titel im Sinne des Meldewesens sind.</para>
+
+<para>Beispiel: Dr.</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="0"/>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent2" nameend="child">
+                  <emphasis role="bold">geburtsname</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">AllgemeinerName</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">0..1</emphasis>
+               </entry>
+               <entry>
+                  <xref linkend="XHochschule.Kernkomponenten.AllgemeinerName"
+                        role="AbschnittNummer"/>
+               </entry>
+               <entry>
+                  <xref linkend="XHochschule.Kernkomponenten.AllgemeinerName" role="Seitenzahl"/>
+               </entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="0"/>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent2" nameend="page"><para>Der Geburtsname ist der Nachname einer Person, der sich jeweils aus dem Geburtseintrag für diese Person ergibt. Der Geburtsname ist i.d.R. der Nachname, der vor der ersten Eheschließung oder Lebenspartnerschaft geführt wurde.</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="0"/>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent2" nameend="child">
+                  <emphasis role="bold">fruehererNamen</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">AllgemeinerName</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">0..n</emphasis>
+               </entry>
+               <entry>
+                  <xref linkend="XHochschule.Kernkomponenten.AllgemeinerName"
+                        role="AbschnittNummer"/>
+               </entry>
+               <entry>
+                  <xref linkend="XHochschule.Kernkomponenten.AllgemeinerName" role="Seitenzahl"/>
+               </entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="0"/>
+               <entry rowsep="1" colsep="1"/>
+               <entry namest="indent2" nameend="page"><para>Der frühere Familienname ist der Nachname, den eine Person vor einer Nachnamensänderung geführt hat.</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="child">
+                  <emphasis role="bold">geburt</emphasis>
+               </entry>
+               <entry/>
+               <entry>
+                  <emphasis role="bold">1</emphasis>
+               </entry>
+               <entry/>
+               <entry/>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="page"><para>Geburtsdatum und Geburtsort (Kreis, Land) der versicherten Person.</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="0"/>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent2" nameend="child">
+                  <emphasis role="bold">geburtsdatum</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">TeilbekanntesDatum</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">1</emphasis>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Quelle"/>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Seitenzahl"/>
+               </entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="0"/>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent2" nameend="page"><para>Das "datum" beinhaltet das Geburtsdatum, also Tag, Monat und Jahr der Vollendung der Geburt.</para>
+
+<para>Bei Bedarf einer höheren Genauigkeit kann auch die Uhrzeit angegeben werden.</para>
+
+<para>Anmerkung: Bei Bedarf einer höheren Genauigkeit kann auch die Uhrzeit angegeben werden, indem der W3C-Datentyp "dateTime" verwendet wird. Auch ungenaue Datumsangaben dürfen gemacht werden (Nutzung der Datentypen "gYear" bzw. "gYearMonth").</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="0"/>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent2" nameend="child">
+                  <emphasis role="bold">geburtsort</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">Ortsangabe</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">1</emphasis>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Quelle"/>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Seitenzahl"/>
+               </entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="0"/>
+               <entry rowsep="1" colsep="1"/>
+               <entry namest="indent2" nameend="page"><para>Hier werden Angaben zum Ort einer Geburt gemacht (z. B. Geburtsort, Geburtsstaat).</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="child">
+                  <emphasis role="bold">geschlecht</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">Code.Geschlecht</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">1</emphasis>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Quelle"/>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Seitenzahl"/>
+               </entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="page"><para>Geschlecht der versicherten Person: männlich, weiblich, ohne Eintrag oder divers.</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="child">
+                  <emphasis role="bold">staatsangehoerigkeit</emphasis>
+               </entry>
+               <entry/>
+               <entry>
+                  <emphasis role="bold">1</emphasis>
+               </entry>
+               <entry/>
+               <entry/>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="page"><para>Staatsangehörigkeit der versicherten Person, gegebenenfalls mit früherer Staatsangehörigkeit und Datum, bis zu dem diese bestand.</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="0"/>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent2" nameend="child">
+                  <emphasis role="bold">staatsangehoerigkeit</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">Code.Staatsangehoerigkeit</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">1</emphasis>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Quelle"/>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Seitenzahl"/>
+               </entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="0"/>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent2" nameend="page"><para>Aktuelle Staatsangehörigkeit.</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="0"/>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent2" nameend="child">
+                  <emphasis role="bold">fruehereStaatsangehoerigkeit</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">Code.Staatsangehoerigkeit</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">0..1</emphasis>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Quelle"/>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Seitenzahl"/>
+               </entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="0"/>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent2" nameend="page"><para>Frühere Staatsangehörigkeit, falls vorhanden.</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="0"/>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent2" nameend="child">
+                  <emphasis role="bold">fruehereStaatsangehoerigkeitBis</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">xs:date</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">0..1</emphasis>
+               </entry>
+               <entry/>
+               <entry/>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="0"/>
+               <entry rowsep="1" colsep="1"/>
+               <entry namest="indent2" nameend="page"><para>Datum, bis zu dem die frühere Staatsangehörigkeit bestand.</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="child">
+                  <emphasis role="bold">anschrift</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">Anschrift</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">1</emphasis>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Quelle"/>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Seitenzahl"/>
+               </entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="page"><para>Anschrift der versicherten Person (Straße, Hausnummer, Adresszusatz, Postleitzahl, Wohnort).</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="child">
+                  <emphasis role="bold">telefon</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">String.Localized</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">0..1</emphasis>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Quelle"/>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Seitenzahl"/>
+               </entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="page"><para>Telefonnummer der versicherten Person.</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="child">
+                  <emphasis role="bold">telefax</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">String.Localized</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">0..1</emphasis>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Quelle"/>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Seitenzahl"/>
+               </entry>
+            </row>
+            <row>
+               <entry rowsep="1" colsep="1"/>
+               <entry namest="indent1" nameend="page"><para>Telefaxnummer der versicherten Person.</para></entry>
+            </row>
+            <row>
+               <entry namest="indent0" nameend="child">
+                  <emphasis role="bold">angabenZuHochschuleUndZeitraum</emphasis>
+               </entry>
+               <entry/>
+               <entry>
+                  <emphasis role="bold">1</emphasis>
+               </entry>
+               <entry/>
+               <entry/>
+            </row>
+            <row>
+               <entry namest="indent0" nameend="page"><para>Angaben zur Hochschule und zum Zeitraum der dort absolvierten akademischen Ausbildung nach dem vollendeten 17. Lebensjahr (Formblatt Ziffer 2)</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="child">
+                  <emphasis role="bold">fachrichtung</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">String.Localized</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">1</emphasis>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Quelle"/>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Seitenzahl"/>
+               </entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="page"><para>Fachrichtung oder Bezeichnung der Ausbildung.</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="child">
+                  <emphasis role="bold">hochschulsignatur</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">Code.Hochschulsignatur</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">0..1</emphasis>
+               </entry>
+               <entry>
+                  <xref linkend="XHochschule.Baukasten.Codes.Code.Hochschulsignatur"
+                        role="AbschnittNummer"/>
+               </entry>
+               <entry>
+                  <xref linkend="XHochschule.Baukasten.Codes.Code.Hochschulsignatur"
                         role="Seitenzahl"/>
                </entry>
             </row>
             <row>
-               <entry namest="indent0" nameend="page"><para>Aufzählung aller Studienabschnitte zum Nachweis des Studierendenstatus der empfangenden Person. Bei Beurlaubung muss immer der Beurlaubungsgrund aufgeführt werden. Ein Studienabschnitt ist ein zeitlich, fachlich, und verwaltungstechnisch abgegrenzter Teil eines Studiums. </para></entry>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="page"><para>Dieses Feld gibt den Schlüssel einer Hochschule nach dem Verzeichnis des Statistischen Bundesamtes (DESTATIS) an. Es handelt sich um Erhebungsschlüssel für Zwecke der Bundesstatistik.</para>
+<para>Eine Hochschule mit mehreren Standorten kann dabei auch mehr als einen Schlüssel haben. In diesem Fall soll derjenige Schlüssel bzw. Standort verwendet werden, der für das betreffende XHochschule-Dokument am besten passt, bzw. am relevantesten ist.</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="child">
+                  <emphasis role="bold">nameDerAusbildungsstaette</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">String.Localized</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">1</emphasis>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Quelle"/>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Seitenzahl"/>
+               </entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="page"><para>Dieses Feld gibt den Namen der Hochschule an.</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="child">
+                  <emphasis role="bold">ortDerAusbildungsstaette</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">Ortsangabe</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">1</emphasis>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Quelle"/>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Seitenzahl"/>
+               </entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="page"><para>Dieses Feld gibt den Ort der Hochschule an.</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="child">
+                  <emphasis role="bold">zeitraum</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">Zeitraum</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">1</emphasis>
+               </entry>
+               <entry>
+                  <xref linkend="XHochschule.Kernkomponenten.Zeitraum" role="AbschnittNummer"/>
+               </entry>
+               <entry>
+                  <xref linkend="XHochschule.Kernkomponenten.Zeitraum" role="Seitenzahl"/>
+               </entry>
+            </row>
+            <row>
+               <entry rowsep="1" colsep="1"/>
+               <entry namest="indent1" nameend="page"><para>Zeitraum der Hochschulausbildung.</para></entry>
+            </row>
+            <row>
+               <entry namest="indent0" nameend="child">
+                  <emphasis role="bold">angabenZumHochschulbesuch</emphasis>
+               </entry>
+               <entry/>
+               <entry>
+                  <emphasis role="bold">1</emphasis>
+               </entry>
+               <entry/>
+               <entry/>
+            </row>
+            <row>
+               <entry namest="indent0" nameend="page"><para>Angaben zum Hochschulbesuch (Formblatt Ziffer 4).</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="child">
+                  <emphasis role="bold">urlaubssemester</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">xs:boolean</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">1</emphasis>
+               </entry>
+               <entry/>
+               <entry/>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="page"><para>Wurde die Ausbildung durch ein Urlaubssemester unterbrochen? </para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="child">
+                  <emphasis role="bold">zeitraumDerBeurlaubung</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">Zeitraum</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">0..1</emphasis>
+               </entry>
+               <entry>
+                  <xref linkend="XHochschule.Kernkomponenten.Zeitraum" role="AbschnittNummer"/>
+               </entry>
+               <entry>
+                  <xref linkend="XHochschule.Kernkomponenten.Zeitraum" role="Seitenzahl"/>
+               </entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="page"><para>Zeitraum des Urlaubssemesters.</para></entry>
             </row>
             <row>
                <entry rowsep="0" colsep="1"/>
@@ -151,34 +745,70 @@
             </row>
             <row>
                <entry rowsep="0" colsep="1"/>
-               <entry namest="indent1" nameend="page"><para>Grund für die Beurlaubung nach DESTATIS Erhebungsschlüssel. Darf nur bei der Rentenbescheinigung angegeben werden.</para></entry>
+               <entry namest="indent1" nameend="page"><para>Grund des Urlaubssemesters.</para></entry>
             </row>
             <row>
                <entry rowsep="0" colsep="1"/>
                <entry namest="indent1" nameend="child">
-                  <emphasis role="bold">ausbildungsstaette</emphasis>
+                  <emphasis role="bold">abschlusspruefung</emphasis>
                </entry>
                <entry>
-                  <emphasis role="codebf">Hochschule</emphasis>
+                  <emphasis role="codebf">xs:boolean</emphasis>
                </entry>
                <entry>
                   <emphasis role="bold">1</emphasis>
                </entry>
-               <entry>
-                  <xref linkend="XHochschule.Baukasten.Hochschule" role="AbschnittNummer"/>
-               </entry>
-               <entry>
-                  <xref linkend="XHochschule.Baukasten.Hochschule" role="Seitenzahl"/>
-               </entry>
+               <entry/>
+               <entry/>
             </row>
             <row>
                <entry rowsep="0" colsep="1"/>
-               <entry namest="indent1" nameend="page"><para>Hochschule, an der dieser Studienabschnitt stattgefunden hat. Diese kann eine andere als die ausstellende Hochschule sein.</para></entry>
+               <entry namest="indent1" nameend="page"><para>Wurde die Ausbildung mit einer Abschlussprüfung beendet?</para></entry>
             </row>
             <row>
                <entry rowsep="0" colsep="1"/>
                <entry namest="indent1" nameend="child">
-                  <emphasis role="bold">vorzeitigBeendet</emphasis>
+                  <emphasis role="bold">abschlussbezeichnung</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">String.Localized</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">0..1</emphasis>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Quelle"/>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Seitenzahl"/>
+               </entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="page"><para>Bezeichnung des Abschlusses („als“).</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="child">
+                  <emphasis role="bold">datumDerPruefung</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">xs:date</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">0..1</emphasis>
+               </entry>
+               <entry/>
+               <entry/>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="page"><para>Datum der Prüfung.</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="child">
+                  <emphasis role="bold">letzterUnterrichtstagFallsKeineAbschlusspruefung</emphasis>
                </entry>
                <entry>
                   <emphasis role="codebf">xs:date</emphasis>
@@ -191,7 +821,61 @@
             </row>
             <row>
                <entry rowsep="1" colsep="1"/>
-               <entry namest="indent1" nameend="page"><para>Angabe eines Datums für den Fall, dass der Studienabschnitt außerplanmässig vorzeitig beendet wurde.</para></entry>
+               <entry namest="indent1" nameend="page"><para>Letzter Unterrichtstag, falls eine Abschlussprüfung nicht vorgesehen ist oder nicht abgelegt wurde.</para></entry>
+            </row>
+            <row>
+               <entry namest="indent0" nameend="child">
+                  <emphasis role="bold">angabenZurPromotion</emphasis>
+               </entry>
+               <entry/>
+               <entry>
+                  <emphasis role="bold">0..1</emphasis>
+               </entry>
+               <entry/>
+               <entry/>
+            </row>
+            <row>
+               <entry namest="indent0" nameend="page"><para>Angaben zur Promotion (Formblatt Ziffer 5).</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="child">
+                  <emphasis role="bold">fachrichtung</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">String.Localized</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">1</emphasis>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Quelle"/>
+               </entry>
+               <entry>
+                  <xref linkend="externe.modelle.XBildung" role="Seitenzahl"/>
+               </entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="page"><para>Fachrichtung der Promotion.</para></entry>
+            </row>
+            <row>
+               <entry rowsep="0" colsep="1"/>
+               <entry namest="indent1" nameend="child">
+                  <emphasis role="bold">datum</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="codebf">xs:date</emphasis>
+               </entry>
+               <entry>
+                  <emphasis role="bold">1</emphasis>
+               </entry>
+               <entry/>
+               <entry/>
+            </row>
+            <row>
+               <entry rowsep="1" colsep="1"/>
+               <entry namest="indent1" nameend="page"><para>Datum der Promotion.</para></entry>
             </row>
             <row>
                <entry namest="indent0" nameend="child">
@@ -201,7 +885,7 @@
                   <emphasis role="codebf">Verifikation</emphasis>
                </entry>
                <entry>
-                  <emphasis role="bold">0..2</emphasis>
+                  <emphasis role="bold">0..n</emphasis>
                </entry>
                <entry>
                   <xref linkend="XHochschule.Baukasten.Verifikation" role="AbschnittNummer"/>
@@ -211,14 +895,14 @@
                </entry>
             </row>
             <row>
-               <entry namest="indent0" nameend="page"><para>Zusätzliche Informationen der Bildungseinrichtung zur Verifikation eines Dokuments. Es können bis zu zwei verschiedene Dokumenttypen verifiziert werden. Eine Angabe dient beispielsweise zur Verifikation eines PDF-Dokuments und die andere zur Verifikation einer XML-Datei.</para></entry>
+               <entry namest="indent0" nameend="page"><para>Zusätzliche Informationen der Bildungseinrichtung zur Verifikation eines Dokuments. Es können verschiedene Dokumenttypen verifiziert werden. Eine Angabe dient beispielsweise zur Verifikation eines PDF-Dokuments und eine andere zur Verifikation einer XML-Datei.</para></entry>
             </row>
             <row>
                <entry namest="indent0" nameend="child">
                   <emphasis role="bold">Signature</emphasis> (ref)</entry>
                <entry/>
                <entry>
-                  <emphasis role="bold">0..1</emphasis>
+                  <emphasis role="bold">1..n</emphasis>
                </entry>
                <entry>
                   <xref linkend="externe.modelle." role="Quelle"/>
@@ -228,54 +912,10 @@
                </entry>
             </row>
             <row>
-               <entry namest="indent0" nameend="page"><para>Hier kann eine digitale Signatur angegeben werden.</para></entry>
+               <entry namest="indent0" nameend="page"><para>Hier muss mindestens eine digitale Signatur angegeben werden. Sie ersetzt Stempel und Unterschrift der Ausbildungsstätte (Ziffer 6).</para></entry>
             </row>
          </tbody>
       </tgroup>
    </informaltable>
    <para/>
-   <section>
-      <title>Geschäftsregeln</title>
-      <informaltable xml:id="table.XHochschule.Bescheinigungen.rentenbescheinigung.rules">
-         <tgroup cols="2">
-            <colspec colname="id" colnum="1" colwidth="20mm"/>
-            <colspec colname="regel" colnum="2" colwidth="140mm"/>
-            <thead>
-               <row>
-                  <entry>ID</entry>
-                  <entry>Regel / XPath</entry>
-               </row>
-            </thead>
-            <tbody>
-               <row>
-                  <entry morerows="1">S&#x200B;C&#x200B;H&#x200B;-&#x200B;X&#x200B;H&#x200B;S&#x200B;-&#x200B;0&#x200B;0&#x200B;3&#x200B;2&#x200B;-&#x200B;k&#x200B;e&#x200B;i&#x200B;n&#x200B;A&#x200B;b&#x200B;l&#x200B;a&#x200B;u&#x200B;f&#x200B;d&#x200B;a&#x200B;t&#x200B;u&#x200B;m&#x200B;R&#x200B;e&#x200B;n&#x200B;t&#x200B;e&#x200B;n&#x200B;v&#x200B;e&#x200B;r&#x200B;s&#x200B;i&#x200B;c&#x200B;h&#x200B;e&#x200B;r&#x200B;u&#x200B;n&#x200B;g&#x200B;s&#x200B;n&#x200B;u&#x200B;m&#x200B;m&#x200B;e&#x200B;r&#x200B;</entry>
-                  <entry>XHS-0032 Die Rentenversicheurngsnummer ist ab Geburt ein Leben lang gültig. Das Ablaufdatum darf nicht angezeigt werden.</entry>
-               </row>
-               <row>
-                  <entry align="left">
-                     <para>
-                        <emphasis role="codebf">not(exists(*:rentenversicherungsnummer/gueltigkeit/ende))</emphasis>
-                     </para>
-                  </entry>
-               </row>
-               <row>
-                  <entry namest="id" nameend="regel">
-                     <emphasis role="codebf">xhs:studienabschnitt</emphasis>
-                  </entry>
-               </row>
-               <row>
-                  <entry morerows="1">S&#x200B;C&#x200B;H&#x200B;-&#x200B;X&#x200B;H&#x200B;S&#x200B;-&#x200B;0&#x200B;0&#x200B;0&#x200B;1&#x200B;-&#x200B;W&#x200B;e&#x200B;n&#x200B;n&#x200B;B&#x200B;e&#x200B;u&#x200B;r&#x200B;l&#x200B;a&#x200B;u&#x200B;b&#x200B;t&#x200B;D&#x200B;a&#x200B;n&#x200B;n&#x200B;B&#x200B;e&#x200B;u&#x200B;r&#x200B;l&#x200B;a&#x200B;u&#x200B;b&#x200B;u&#x200B;n&#x200B;g&#x200B;s&#x200B;g&#x200B;r&#x200B;u&#x200B;n&#x200B;d&#x200B;</entry>
-                  <entry>XHS-0001 Wenn und nur wenn der Beurlaubungsstatus 'beurlaubt' ist, darf der Beurlaubungsgrund angegeben werden.</entry>
-               </row>
-               <row>
-                  <entry align="left">
-                     <para>
-                        <emphasis role="codebf">if (*:beurlaubungsstatus/code/code = 'http://xhochschule.de/def/xhochschule/1.0/code/beurlaubungsstatus/beurlaubt') then exists(*:beurlaubungsgrund) else empty(*:beurlaubungsgrund)</emphasis>
-                     </para>
-                  </entry>
-               </row>
-            </tbody>
-         </tgroup>
-      </informaltable>
-   </section>
 </section>

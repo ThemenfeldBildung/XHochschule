@@ -7,7 +7,7 @@
          xml:lang="de"
          xml:id="XHochschule.Bildungsnachweise.transcriptOfRecords">
    <title>transcriptOfRecords</title>
-   <subtitle>Nachricht: <emphasis role="codebf">transcriptOfRecords</emphasis>
+   <subtitle>Dokument: <emphasis role="codebf">transcriptOfRecords</emphasis>
    </subtitle><para>Das Transcript of Records (TOR) ist ein Bildungs- und Leistungsnachweis einer Hochschule und enthält üblicherweise Angaben wie Prüfungsleistungen, Prüfungsnoten, Auflistung besuchter Kurse und erreichter ECTS-Punkte. </para><figure xml:id="figure.XHochschule.Bildungsnachweise.transcriptOfRecords">
       <title>transcriptOfRecords</title>
       <mediaobject>
@@ -19,7 +19,7 @@
          </imageobject>
       </mediaobject>
    </figure>
-   <para>Diese Nachricht  ist eine Erweiterung des Basistyps <emphasis role="codebf">Dokument</emphasis> (siehe <xref linkend="XHochschule.Baukasten.Dokument" role="AS"/>).</para>
+   <para>Das Dokument <emphasis role="codebf">transcriptOfRecords</emphasis> ist eine Erweiterung des Basistyps <emphasis role="codebf">Dokument</emphasis> (siehe <xref linkend="XHochschule.Baukasten.Dokument" role="AS"/>).</para>
    <informaltable xml:id="table.XHochschule.Bildungsnachweise.transcriptOfRecords">
       <tgroup cols="11">
          <colspec colname="indent0" colnum="1" colwidth="5mm"/>
@@ -112,7 +112,7 @@
                   <emphasis role="bold">Signature</emphasis> (ref)</entry>
                <entry/>
                <entry>
-                  <emphasis role="bold">0..1</emphasis>
+                  <emphasis role="bold">1..n</emphasis>
                </entry>
                <entry>
                   <xref linkend="externe.modelle." role="Quelle"/>
@@ -122,7 +122,7 @@
                </entry>
             </row>
             <row>
-               <entry namest="indent0" nameend="page"><para>Hier kann eine digitale Signatur angegeben werden.</para></entry>
+               <entry namest="indent0" nameend="page"><para>Hier muss mindestens eine digitale Signatur angegeben werden.</para></entry>
             </row>
          </tbody>
       </tgroup>

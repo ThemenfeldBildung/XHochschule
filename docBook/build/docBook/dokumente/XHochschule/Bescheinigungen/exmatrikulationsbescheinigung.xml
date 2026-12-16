@@ -7,7 +7,7 @@
          xml:lang="de"
          xml:id="XHochschule.Bescheinigungen.exmatrikulationsbescheinigung">
    <title>exmatrikulationsbescheinigung</title>
-   <subtitle>Nachricht: <emphasis role="codebf">exmatrikulationsbescheinigung</emphasis>
+   <subtitle>Dokument: <emphasis role="codebf">exmatrikulationsbescheinigung</emphasis>
    </subtitle><para>Exmatrikulationsbescheinigung, die für einen Studienplatzwechsel benötigt wird. Diese enthält üblicherweise Angaben zum Zeitraum des Studiums und dem Datum der Exmatrikulation.</para><figure xml:id="figure.XHochschule.Bescheinigungen.exmatrikulationsbescheinigung">
       <title>exmatrikulationsbescheinigung</title>
       <mediaobject>
@@ -19,7 +19,7 @@
          </imageobject>
       </mediaobject>
    </figure>
-   <para>Diese Nachricht  ist eine Erweiterung des Basistyps <emphasis role="codebf">Dokument</emphasis> (siehe <xref linkend="XHochschule.Baukasten.Dokument" role="AS"/>).</para>
+   <para>Das Dokument <emphasis role="codebf">exmatrikulationsbescheinigung</emphasis> ist eine Erweiterung des Basistyps <emphasis role="codebf">Dokument</emphasis> (siehe <xref linkend="XHochschule.Baukasten.Dokument" role="AS"/>).</para>
    <informaltable xml:id="table.XHochschule.Bescheinigungen.exmatrikulationsbescheinigung">
       <tgroup cols="11">
          <colspec colname="indent0" colnum="1" colwidth="5mm"/>
@@ -154,7 +154,7 @@ hier angegeben werden.</para></entry>
                   <emphasis role="codebf">Verifikation</emphasis>
                </entry>
                <entry>
-                  <emphasis role="bold">0..2</emphasis>
+                  <emphasis role="bold">0..n</emphasis>
                </entry>
                <entry>
                   <xref linkend="XHochschule.Baukasten.Verifikation" role="AbschnittNummer"/>
@@ -164,14 +164,14 @@ hier angegeben werden.</para></entry>
                </entry>
             </row>
             <row>
-               <entry namest="indent0" nameend="page"><para>Zusätzliche Informationen der Bildungseinrichtung zur Verifikation eines Dokuments. Es können bis zu zwei verschiedene Dokumenttypen verifiziert werden. Eine Angabe dient beispielsweise zur Verifikation eines PDF-Dokuments und die andere zur Verifikation einer XML-Datei.</para></entry>
+               <entry namest="indent0" nameend="page"><para>Zusätzliche Informationen der Bildungseinrichtung zur Verifikation eines Dokuments. Es können verschiedene Dokumenttypen verifiziert werden. Eine Angabe dient beispielsweise zur Verifikation eines PDF-Dokuments und eine andere zur Verifikation einer XML-Datei.</para></entry>
             </row>
             <row>
                <entry namest="indent0" nameend="child">
                   <emphasis role="bold">Signature</emphasis> (ref)</entry>
                <entry/>
                <entry>
-                  <emphasis role="bold">0..1</emphasis>
+                  <emphasis role="bold">1..n</emphasis>
                </entry>
                <entry>
                   <xref linkend="externe.modelle." role="Quelle"/>
@@ -181,7 +181,7 @@ hier angegeben werden.</para></entry>
                </entry>
             </row>
             <row>
-               <entry namest="indent0" nameend="page"><para>Hier kann eine digitale Signatur angegeben werden.</para></entry>
+               <entry namest="indent0" nameend="page"><para>Hier muss mindestens eine digitale Signatur angegeben werden.</para></entry>
             </row>
          </tbody>
       </tgroup>

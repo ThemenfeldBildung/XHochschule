@@ -7,7 +7,7 @@
          xml:lang="de"
          xml:id="XHochschule.Bildungsnachweise.hochschulabschlusszeugnis">
    <title>hochschulabschlusszeugnis</title>
-   <subtitle>Nachricht: <emphasis role="codebf">hochschulabschlusszeugnis</emphasis>
+   <subtitle>Dokument: <emphasis role="codebf">hochschulabschlusszeugnis</emphasis>
    </subtitle><para>Ein Dokument, das die Datenstrukturen enthält, wie sie ein Studierender im Rahmen eines digital ausgestellten maschinenverarbeitbaren Hochschulabschlusszeugnisses erhält. 
 Alle Module, wie auch die Abschlussarbeit, können über das Element "leistung " mit der zugehörigen Codeliste "leistungsart" abgebildet werden.
 Zum Beispiel kann das Element "leistung" in sich geschachtelt werden und mit den Werten von "leistungsart" wie Vorlesungen, Praktika, Klausuren, Abschlussarbeit etc. alle möglichen Szenarien zur Beschreibung eines Studiums und dessen Unterelemente abdecken.</para>
@@ -22,7 +22,7 @@ Zum Beispiel kann das Element "leistung" in sich geschachtelt werden und mit den
          </imageobject>
       </mediaobject>
    </figure>
-   <para>Diese Nachricht  ist eine Erweiterung des Basistyps <emphasis role="codebf">Dokument</emphasis> (siehe <xref linkend="XHochschule.Baukasten.Dokument" role="AS"/>).</para>
+   <para>Das Dokument <emphasis role="codebf">hochschulabschlusszeugnis</emphasis> ist eine Erweiterung des Basistyps <emphasis role="codebf">Dokument</emphasis> (siehe <xref linkend="XHochschule.Baukasten.Dokument" role="AS"/>).</para>
    <informaltable xml:id="table.XHochschule.Bildungsnachweise.hochschulabschlusszeugnis">
       <tgroup cols="11">
          <colspec colname="indent0" colnum="1" colwidth="5mm"/>
@@ -144,7 +144,7 @@ Zum Beispiel kann das Element "leistung" in sich geschachtelt werden und mit den
                </entry>
             </row>
             <row>
-               <entry namest="indent0" nameend="page"><para>Element für die strukturierte Abbildung der Studienleistungen. An oberster Ebene dient die Klasse zur Spezifizierung des Studienfachs (Synonym zu Studiengang, bezeichnet den spezifischen Aufbau und die fachliche Ausrichtung eines Studiums). Die jeweilige Art der Leistung, z.B. Studienfach, Modul, Klausur etc., wird durch das Kindelement "leistungsart" angegeben. "Leistung" kann sich selbst als Kindelement enthalten, um die aufgeschlüsselten Inhalte des Studienfachs abzubilden. "leistung" kann so oft in sich geschachtelt werden, wie es die organisatorische Aufteilung des Studienfachs erfordert. Z. B. kann das Studienfach "Biophysik" ("Leistung" mit "leistungsart" = Studienfach) mehrere Module ("leistung" mit "leistungsart" = Modul) enthalten, die wiederum jeweils mehrere Elemente "leistung" mit "leistungsart" = Abschlussarbeit, Vorlesungen, Praktika, Klausuren etc. enthalten.</para></entry>
+               <entry namest="indent0" nameend="page"><para>Element für die strukturierte Abbildung der Studienleistungen. An oberster Ebene dient die Klasse zur Spezifizierung des Studienfachs (Synonym zu Studiengang, bezeichnet den spezifischen Aufbau und die fachliche Ausrichtung eines Studiums). Die jeweilige Art der Leistung, z.B. Studienfach, Modul, Klausur etc., wird durch das Kindelement "leistungsart" angegeben. "Leistung" kann sich selbst als Kindelement enthalten, um die aufgeschlüsselten Inhalte des Studienfachs abzubilden. "leistung" kann so oft in sich geschachtelt werden, wie es die organisatorische Aufteilung des Studienfachs erfordert. Z. B. kann das Studienfach "Biophysik" ("Leistung" mit "leistungsart" = Studienfach) mehrere Module ("leistung" mit "leistungsart" = Modul) enthalten, die wiederum jeweils mehrere Elemente "leistung" mit "leistungsart" = Abschlussarbeit, Vorlesungen, Praktika, Klausuren etc. enthalten.   </para></entry>
             </row>
             <row>
                <entry namest="indent0" nameend="child">
@@ -353,7 +353,7 @@ Zum Beispiel kann das Element "leistung" in sich geschachtelt werden und mit den
                   <emphasis role="bold">Signature</emphasis> (ref)</entry>
                <entry/>
                <entry>
-                  <emphasis role="bold">0..1</emphasis>
+                  <emphasis role="bold">1..n</emphasis>
                </entry>
                <entry>
                   <xref linkend="externe.modelle." role="Quelle"/>
@@ -363,7 +363,7 @@ Zum Beispiel kann das Element "leistung" in sich geschachtelt werden und mit den
                </entry>
             </row>
             <row>
-               <entry namest="indent0" nameend="page"><para>Hier kann eine digitale Signatur angegeben werden.</para></entry>
+               <entry namest="indent0" nameend="page"><para>Hier muss mindestens eine digitale Signatur angegeben werden.</para></entry>
             </row>
          </tbody>
       </tgroup>
@@ -443,6 +443,47 @@ Zum Beispiel kann das Element "leistung" in sich geschachtelt werden und mit den
                   <entry align="left">
                      <para>
                         <emphasis role="codebf">(matches(., '^(6([,.]0)?|([1-5]([,.]\d+)))|[A-F][+-]?$'))</emphasis>
+                     </para>
+                  </entry>
+               </row>
+               <row>
+                  <entry namest="id" nameend="regel">
+                     <emphasis role="codebf">xhs:diplomaSupplement/xhs:erzielteErgebnisse/xhs:lernergebnisse</emphasis>
+                  </entry>
+               </row>
+               <row>
+                  <entry morerows="1">S&#x200B;C&#x200B;H&#x200B;-&#x200B;X&#x200B;H&#x200B;S&#x200B;-&#x200B;0&#x200B;0&#x200B;3&#x200B;3&#x200B;-&#x200B;l&#x200B;e&#x200B;r&#x200B;n&#x200B;e&#x200B;r&#x200B;g&#x200B;e&#x200B;b&#x200B;n&#x200B;i&#x200B;s&#x200B;s&#x200B;e&#x200B;I&#x200B;m&#x200B;D&#x200B;S&#x200B;</entry>
+                  <entry>XHS-0033 Im Feld 'lernergebnisse' muss entweder 'beschreibung' oder 'beschreibungAlsHTML' angegeben werden. Die Felder 'umfangInSWS', 'modulbeschreibungNachKMK' und 'versionDesModulhandbuchs' dürfen im Diploma Supplement nicht angegeben werden.</entry>
+               </row>
+               <row>
+                  <entry align="left">
+                     <para>
+                        <emphasis role="codebf">(exists(*:beschreibung) or exists(*:beschreibungAlsHTML))</emphasis>
+                     </para>
+                     <para>
+                        <emphasis role="codebf">and empty(*:umfangInSWS)</emphasis>
+                     </para>
+                     <para>
+                        <emphasis role="codebf">and empty(*:modulbeschreibungNachKMK)</emphasis>
+                     </para>
+                     <para>
+                        <emphasis role="codebf">and empty(*:versionDesModulhandbuchs)</emphasis>
+                     </para>
+                  </entry>
+               </row>
+               <row>
+                  <entry namest="id" nameend="regel">
+                     <emphasis role="codebf">xhs:diplomaSupplement/xhs:studierende</emphasis>
+                  </entry>
+               </row>
+               <row>
+                  <entry morerows="1">S&#x200B;C&#x200B;H&#x200B;-&#x200B;X&#x200B;H&#x200B;S&#x200B;-&#x200B;0&#x200B;0&#x200B;3&#x200B;4&#x200B;-&#x200B;g&#x200B;e&#x200B;b&#x200B;u&#x200B;r&#x200B;t&#x200B;s&#x200B;d&#x200B;a&#x200B;t&#x200B;u&#x200B;m&#x200B;I&#x200B;m&#x200B;D&#x200B;S&#x200B;</entry>
+                  <entry>XHS-0034 Im Diploma Supplement muss das Geburtsdatum der studierenden Person angegeben werden.</entry>
+               </row>
+               <row>
+                  <entry align="left">
+                     <para>
+                        <emphasis role="codebf">exists(*:studierende/*:geburt/*:datum)</emphasis>
                      </para>
                   </entry>
                </row>

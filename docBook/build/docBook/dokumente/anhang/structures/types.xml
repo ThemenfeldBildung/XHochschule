@@ -8,6 +8,47 @@
       <kosit:property name="name"/>
       <kosit:property name="nichtVorhanden"/>
    </kosit:type>
+   <kosit:type name="Anschrift" prefix="xbd">
+      <kosit:property name="hausnummer"/>
+      <kosit:property name="ort"/>
+      <kosit:property name="postfach"/>
+      <kosit:property name="postleitzahl"/>
+      <kosit:property name="staat"/>
+      <kosit:property name="strasse"/>
+      <kosit:property name="zusatz"/>
+   </kosit:type>
+   <kosit:type name="Ausbildungsbetrieb" prefix="xbd">
+      <kosit:property name="anschrift"/>
+      <kosit:property name="anschrift/strasse"/>
+      <kosit:property name="anschrift/hausnummer"/>
+      <kosit:property name="anschrift/postfach"/>
+      <kosit:property name="anschrift/postleitzahl"/>
+      <kosit:property name="anschrift/ort"/>
+      <kosit:property name="anschrift/zusatz"/>
+      <kosit:property name="anschrift/staat"/>
+      <kosit:property name="ausbildungsstaette"/>
+      <kosit:property name="ausbildungsstaette/name"/>
+      <kosit:property name="ausbildungsstaette/name/name"/>
+      <kosit:property name="ausbildungsstaette/name/kurzbezeichnung"/>
+      <kosit:property name="ausbildungsstaette/anschrift"/>
+      <kosit:property name="ausbildungsstaette/anschrift/strasse"/>
+      <kosit:property name="ausbildungsstaette/anschrift/hausnummer"/>
+      <kosit:property name="ausbildungsstaette/anschrift/postfach"/>
+      <kosit:property name="ausbildungsstaette/anschrift/postleitzahl"/>
+      <kosit:property name="ausbildungsstaette/anschrift/ort"/>
+      <kosit:property name="ausbildungsstaette/anschrift/zusatz"/>
+      <kosit:property name="ausbildungsstaette/anschrift/staat"/>
+      <kosit:property name="identifikation"/>
+      <kosit:property name="identifikation/id"/>
+      <kosit:property name="identifikation/beschreibung"/>
+      <kosit:property name="identifikation/gueltigkeit"/>
+      <kosit:property name="identifikation/gueltigkeit/beginn"/>
+      <kosit:property name="identifikation/gueltigkeit/ende"/>
+      <kosit:property name="identifikation/gueltigkeit/zusatz"/>
+      <kosit:property name="name"/>
+      <kosit:property name="name/name"/>
+      <kosit:property name="name/kurzbezeichnung"/>
+   </kosit:type>
    <kosit:type name="BehoerdeType" prefix="bn-beh">
       <kosit:property name="erreichbarkeit"/>
       <kosit:property name="erreichbarkeit/kanal"/>
@@ -45,6 +86,8 @@
       <kosit:property name="verzeichnisdienst"/>
    </kosit:type>
    <kosit:type name="Benotung" prefix="xbd">
+      <kosit:property name="beschreibung"/>
+      <kosit:property name="beschreibung/@lang"/>
       <kosit:property name="bewertungsschemaNote"/>
       <kosit:property name="bewertungsschemaNote/schemaURI"/>
       <kosit:property name="bewertungsschemaNote/beschreibung"/>
@@ -135,10 +178,13 @@
    <kosit:type name="Dokument" prefix="xbd">
       <kosit:property name="ausstellung"/>
       <kosit:property name="ausstellung/datum"/>
-      <kosit:property name="ausstellung/ort"/>
-      <kosit:property name="ausstellung/ort/ort"/>
-      <kosit:property name="ausstellung/ort/staat"/>
-      <kosit:property name="gueltigkeitsdatum"/>
+      <kosit:property name="ausstellung/ortsangabe"/>
+      <kosit:property name="ausstellung/ortsangabe/ort"/>
+      <kosit:property name="ausstellung/ortsangabe/staat"/>
+      <kosit:property name="gueltigkeit"/>
+      <kosit:property name="gueltigkeit/beginn"/>
+      <kosit:property name="gueltigkeit/ende"/>
+      <kosit:property name="gueltigkeit/zusatz"/>
       <kosit:property name="nonce"/>
       <kosit:property name="sprache"/>
       <kosit:property name="titel"/>
@@ -176,6 +222,14 @@
       <kosit:property name="hochschulsignatur"/>
       <kosit:property name="name"/>
       <kosit:property name="name/@lang"/>
+   </kosit:type>
+   <kosit:type name="Identifikation" prefix="xbd">
+      <kosit:property name="beschreibung"/>
+      <kosit:property name="gueltigkeit"/>
+      <kosit:property name="gueltigkeit/beginn"/>
+      <kosit:property name="gueltigkeit/ende"/>
+      <kosit:property name="gueltigkeit/zusatz"/>
+      <kosit:property name="id"/>
    </kosit:type>
    <kosit:type name="Identifikation"
                id="XHochschule.Kernkomponenten.Identifikation"
@@ -269,6 +323,8 @@
       <kosit:property name="benotung/bewertungsschemaPunkte/bestandenAbBewertung"/>
       <kosit:property name="benotung/bewertungsschemaPunkte/besteBewertung"/>
       <kosit:property name="benotung/bewertungsschemaPunkte/weitereInformationen"/>
+      <kosit:property name="benotung/beschreibung"/>
+      <kosit:property name="benotung/beschreibung/@lang"/>
       <kosit:property name="beschreibung"/>
       <kosit:property name="beschreibung/beschreibung"/>
       <kosit:property name="beschreibung/beschreibung/@lang"/>
@@ -644,6 +700,10 @@
       <kosit:property name="vorname/name"/>
       <kosit:property name="vorname/nichtVorhanden"/>
    </kosit:type>
+   <kosit:type name="NameOrganisation" prefix="xbd">
+      <kosit:property name="kurzbezeichnung"/>
+      <kosit:property name="name"/>
+   </kosit:type>
    <kosit:type name="NatuerlichePerson"
                id="XHochschule.Kernkomponenten.NatuerlichePerson"
                prefix="xhs">
@@ -688,10 +748,39 @@
       <kosit:property name="staat"/>
    </kosit:type>
    <kosit:type name="Praktikum" prefix="xbd">
-      <kosit:property name="namePraktikumsstelle"/>
-      <kosit:property name="ort"/>
-      <kosit:property name="ort/ort"/>
-      <kosit:property name="ort/staat"/>
+      <kosit:property name="ausbildungsbetrieb"/>
+      <kosit:property name="ausbildungsbetrieb/name"/>
+      <kosit:property name="ausbildungsbetrieb/name/name"/>
+      <kosit:property name="ausbildungsbetrieb/name/kurzbezeichnung"/>
+      <kosit:property name="ausbildungsbetrieb/ausbildungsstaette"/>
+      <kosit:property name="ausbildungsbetrieb/ausbildungsstaette/name"/>
+      <kosit:property name="ausbildungsbetrieb/ausbildungsstaette/name/name"/>
+      <kosit:property name="ausbildungsbetrieb/ausbildungsstaette/name/kurzbezeichnung"/>
+      <kosit:property name="ausbildungsbetrieb/ausbildungsstaette/anschrift"/>
+      <kosit:property name="ausbildungsbetrieb/ausbildungsstaette/anschrift/strasse"/>
+      <kosit:property name="ausbildungsbetrieb/ausbildungsstaette/anschrift/hausnummer"/>
+      <kosit:property name="ausbildungsbetrieb/ausbildungsstaette/anschrift/postfach"/>
+      <kosit:property name="ausbildungsbetrieb/ausbildungsstaette/anschrift/postleitzahl"/>
+      <kosit:property name="ausbildungsbetrieb/ausbildungsstaette/anschrift/ort"/>
+      <kosit:property name="ausbildungsbetrieb/ausbildungsstaette/anschrift/zusatz"/>
+      <kosit:property name="ausbildungsbetrieb/ausbildungsstaette/anschrift/staat"/>
+      <kosit:property name="ausbildungsbetrieb/identifikation"/>
+      <kosit:property name="ausbildungsbetrieb/identifikation/id"/>
+      <kosit:property name="ausbildungsbetrieb/identifikation/beschreibung"/>
+      <kosit:property name="ausbildungsbetrieb/identifikation/gueltigkeit"/>
+      <kosit:property name="ausbildungsbetrieb/identifikation/gueltigkeit/beginn"/>
+      <kosit:property name="ausbildungsbetrieb/identifikation/gueltigkeit/ende"/>
+      <kosit:property name="ausbildungsbetrieb/identifikation/gueltigkeit/zusatz"/>
+      <kosit:property name="ausbildungsbetrieb/anschrift"/>
+      <kosit:property name="ausbildungsbetrieb/anschrift/strasse"/>
+      <kosit:property name="ausbildungsbetrieb/anschrift/hausnummer"/>
+      <kosit:property name="ausbildungsbetrieb/anschrift/postfach"/>
+      <kosit:property name="ausbildungsbetrieb/anschrift/postleitzahl"/>
+      <kosit:property name="ausbildungsbetrieb/anschrift/ort"/>
+      <kosit:property name="ausbildungsbetrieb/anschrift/zusatz"/>
+      <kosit:property name="ausbildungsbetrieb/anschrift/staat"/>
+      <kosit:property name="beschreibung"/>
+      <kosit:property name="beschreibung/@lang"/>
       <kosit:property name="zeitraum"/>
       <kosit:property name="zeitraum/beginn"/>
       <kosit:property name="zeitraum/ende"/>

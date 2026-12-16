@@ -7,7 +7,7 @@
          xml:lang="de"
          xml:id="XHochschule.Bildungsnachweise.diplomaSupplement">
    <title>diplomaSupplement</title>
-   <subtitle>Nachricht: <emphasis role="codebf">diplomaSupplement</emphasis>
+   <subtitle>Dokument: <emphasis role="codebf">diplomaSupplement</emphasis>
    </subtitle><para>Ein Dokument, das die Datenstrukturen enthält, wie sie ein Studierender im Rahmen eines digital ausgestellten maschinenverarbeitbaren Diploma Supplement erhält.
 Dabei deckt die im Element Dokument enthaltene Klasse "ausstellung" den Abschnitt 7.1 des Diploma Supplements ab.</para><figure xml:id="figure.XHochschule.Bildungsnachweise.diplomaSupplement">
       <title>diplomaSupplement</title>
@@ -15,12 +15,12 @@ Dabei deckt die im Element Dokument enthaltene Klasse "ausstellung" den Abschnit
          <imageobject>
             <imagedata format="svg"
                        align="center"
-                       scale="79"
+                       scale="89"
                        fileref="../../../zeichnungen/XHochschule/Bildungsnachweise/diplomaSupplement.svg"/>
          </imageobject>
       </mediaobject>
    </figure>
-   <para>Diese Nachricht  ist eine Erweiterung des Basistyps <emphasis role="codebf">Dokument</emphasis> (siehe <xref linkend="XHochschule.Baukasten.Dokument" role="AS"/>).</para>
+   <para>Das Dokument <emphasis role="codebf">diplomaSupplement</emphasis> ist eine Erweiterung des Basistyps <emphasis role="codebf">Dokument</emphasis> (siehe <xref linkend="XHochschule.Baukasten.Dokument" role="AS"/>).</para>
    <informaltable xml:id="table.XHochschule.Bildungsnachweise.diplomaSupplement">
       <tgroup cols="11">
          <colspec colname="indent0" colnum="1" colwidth="5mm"/>
@@ -50,101 +50,23 @@ Dabei deckt die im Element Dokument enthaltene Klasse "ausstellung" den Abschnit
          <tbody>
             <row>
                <entry namest="indent0" nameend="child">
-                  <emphasis role="bold">angabenInhaber</emphasis>
+                  <emphasis role="bold">studierende</emphasis>
                </entry>
-               <entry/>
+               <entry>
+                  <emphasis role="codebf">Studierender</emphasis>
+               </entry>
                <entry>
                   <emphasis role="bold">1</emphasis>
                </entry>
-               <entry/>
-               <entry/>
+               <entry>
+                  <xref linkend="XHochschule.Baukasten.Studierender" role="AbschnittNummer"/>
+               </entry>
+               <entry>
+                  <xref linkend="XHochschule.Baukasten.Studierender" role="Seitenzahl"/>
+               </entry>
             </row>
             <row>
                <entry namest="indent0" nameend="page"><para>Bezieht sich auf Abschnitt 1. Angaben zum Inhaber / zur Inhaberin der Qualifikation.</para></entry>
-            </row>
-            <row>
-               <entry rowsep="0" colsep="1"/>
-               <entry namest="indent1" nameend="child">
-                  <emphasis role="bold">familienname</emphasis>
-               </entry>
-               <entry>
-                  <emphasis role="codebf">datatypeC</emphasis>
-               </entry>
-               <entry>
-                  <emphasis role="bold">1</emphasis>
-               </entry>
-               <entry>
-                  <xref linkend="externe.modelle.XOEV_Bibliothek" role="Quelle"/>
-               </entry>
-               <entry>
-                  <xref linkend="externe.modelle.XOEV_Bibliothek" role="Seitenzahl"/>
-               </entry>
-            </row>
-            <row>
-               <entry rowsep="0" colsep="1"/>
-               <entry namest="indent1" nameend="page"><para>Bezieht sich auf Abschnitt 1.1. Familienname(n).</para></entry>
-            </row>
-            <row>
-               <entry rowsep="0" colsep="1"/>
-               <entry namest="indent1" nameend="child">
-                  <emphasis role="bold">vorname</emphasis>
-               </entry>
-               <entry>
-                  <emphasis role="codebf">datatypeC</emphasis>
-               </entry>
-               <entry>
-                  <emphasis role="bold">1</emphasis>
-               </entry>
-               <entry>
-                  <xref linkend="externe.modelle.XOEV_Bibliothek" role="Quelle"/>
-               </entry>
-               <entry>
-                  <xref linkend="externe.modelle.XOEV_Bibliothek" role="Seitenzahl"/>
-               </entry>
-            </row>
-            <row>
-               <entry rowsep="0" colsep="1"/>
-               <entry namest="indent1" nameend="page"><para>Bezieht sich auf Abschnitt 1.2. Vorname(n).</para></entry>
-            </row>
-            <row>
-               <entry rowsep="0" colsep="1"/>
-               <entry namest="indent1" nameend="child">
-                  <emphasis role="bold">geburtsdatum</emphasis>
-               </entry>
-               <entry>
-                  <emphasis role="codebf">TeilbekanntesDatum</emphasis>
-               </entry>
-               <entry>
-                  <emphasis role="bold">1</emphasis>
-               </entry>
-               <entry>
-                  <xref linkend="externe.modelle.XBildung" role="Quelle"/>
-               </entry>
-               <entry>
-                  <xref linkend="externe.modelle.XBildung" role="Seitenzahl"/>
-               </entry>
-            </row>
-            <row>
-               <entry rowsep="0" colsep="1"/>
-               <entry namest="indent1" nameend="page"><para>Bezieht sich auf Abschnitt 1.3. Geburtsdatum (TT/MM/JJJJ).</para></entry>
-            </row>
-            <row>
-               <entry rowsep="0" colsep="1"/>
-               <entry namest="indent1" nameend="child">
-                  <emphasis role="bold">matrikelnummer</emphasis>
-               </entry>
-               <entry>
-                  <emphasis role="codebf">xs:string</emphasis>
-               </entry>
-               <entry>
-                  <emphasis role="bold">0..1</emphasis>
-               </entry>
-               <entry/>
-               <entry/>
-            </row>
-            <row>
-               <entry rowsep="1" colsep="1"/>
-               <entry namest="indent1" nameend="page"><para>Bezieht sich auf Abschnitt 1.4. Matrikelnummer oder Code zur Identifizierung des/der Studierenden (wenn vorhanden).</para></entry>
             </row>
             <row>
                <entry namest="indent0" nameend="child">
@@ -210,16 +132,16 @@ Dabei deckt die im Element Dokument enthaltene Klasse "ausstellung" den Abschnit
                   <emphasis role="bold">verleihendeEinrichtung</emphasis>
                </entry>
                <entry>
-                  <emphasis role="codebf">String.Localized</emphasis>
+                  <emphasis role="codebf">Hochschule</emphasis>
                </entry>
                <entry>
                   <emphasis role="bold">1</emphasis>
                </entry>
                <entry>
-                  <xref linkend="externe.modelle.XBildung" role="Quelle"/>
+                  <xref linkend="XHochschule.Baukasten.Hochschule" role="AbschnittNummer"/>
                </entry>
                <entry>
-                  <xref linkend="externe.modelle.XBildung" role="Seitenzahl"/>
+                  <xref linkend="XHochschule.Baukasten.Hochschule" role="Seitenzahl"/>
                </entry>
             </row>
             <row>
@@ -232,16 +154,16 @@ Dabei deckt die im Element Dokument enthaltene Klasse "ausstellung" den Abschnit
                   <emphasis role="bold">durchfuehrendeEinrichtung</emphasis>
                </entry>
                <entry>
-                  <emphasis role="codebf">String.Localized</emphasis>
+                  <emphasis role="codebf">Hochschule</emphasis>
                </entry>
                <entry>
                   <emphasis role="bold">0..1</emphasis>
                </entry>
                <entry>
-                  <xref linkend="externe.modelle.XBildung" role="Quelle"/>
+                  <xref linkend="XHochschule.Baukasten.Hochschule" role="AbschnittNummer"/>
                </entry>
                <entry>
-                  <xref linkend="externe.modelle.XBildung" role="Seitenzahl"/>
+                  <xref linkend="XHochschule.Baukasten.Hochschule" role="Seitenzahl"/>
                </entry>
             </row>
             <row>
@@ -493,21 +415,22 @@ Dabei deckt die im Element Dokument enthaltene Klasse "ausstellung" den Abschnit
                   <emphasis role="bold">lernergebnisse</emphasis>
                </entry>
                <entry>
-                  <emphasis role="codebf">String.Localized</emphasis>
+                  <emphasis role="codebf">Leistungsbeschreibung</emphasis>
                </entry>
                <entry>
                   <emphasis role="bold">1</emphasis>
                </entry>
                <entry>
-                  <xref linkend="externe.modelle.XBildung" role="Quelle"/>
+                  <xref linkend="XHochschule.Baukasten.Leistungsbeschreibung"
+                        role="AbschnittNummer"/>
                </entry>
                <entry>
-                  <xref linkend="externe.modelle.XBildung" role="Seitenzahl"/>
+                  <xref linkend="XHochschule.Baukasten.Leistungsbeschreibung" role="Seitenzahl"/>
                </entry>
             </row>
             <row>
                <entry rowsep="0" colsep="1"/>
-               <entry namest="indent1" nameend="page"><para>Bezieht sich auf Abschnitt 4.2. Lernergebnisse des Studienfachs.</para></entry>
+               <entry namest="indent1" nameend="page">Bezieht sich auf Abschnitt 4.2. Lernergebnisse des Studienfachs.</entry>
             </row>
             <row>
                <entry rowsep="0" colsep="1"/>
@@ -710,7 +633,7 @@ Dabei deckt die im Element Dokument enthaltene Klasse "ausstellung" den Abschnit
                   <emphasis role="bold">Signature</emphasis> (ref)</entry>
                <entry/>
                <entry>
-                  <emphasis role="bold">0..1</emphasis>
+                  <emphasis role="bold">1..n</emphasis>
                </entry>
                <entry>
                   <xref linkend="externe.modelle." role="Quelle"/>
@@ -720,10 +643,68 @@ Dabei deckt die im Element Dokument enthaltene Klasse "ausstellung" den Abschnit
                </entry>
             </row>
             <row>
-               <entry namest="indent0" nameend="page"><para>Hier kann eine digitale Signatur angegeben werden.</para></entry>
+               <entry namest="indent0" nameend="page"><para>Hier muss mindestens eine digitale Signatur angegeben werden.</para></entry>
             </row>
          </tbody>
       </tgroup>
    </informaltable>
    <para/>
+   <section>
+      <title>Geschäftsregeln</title>
+      <informaltable xml:id="table.XHochschule.Bildungsnachweise.diplomaSupplement.rules">
+         <tgroup cols="2">
+            <colspec colname="id" colnum="1" colwidth="20mm"/>
+            <colspec colname="regel" colnum="2" colwidth="140mm"/>
+            <thead>
+               <row>
+                  <entry>ID</entry>
+                  <entry>Regel / XPath</entry>
+               </row>
+            </thead>
+            <tbody>
+               <row>
+                  <entry namest="id" nameend="regel">
+                     <emphasis role="codebf">xhs:erzielteErgebnisse/xhs:lernergebnisse</emphasis>
+                  </entry>
+               </row>
+               <row>
+                  <entry morerows="1">S&#x200B;C&#x200B;H&#x200B;-&#x200B;X&#x200B;H&#x200B;S&#x200B;-&#x200B;0&#x200B;0&#x200B;3&#x200B;3&#x200B;-&#x200B;l&#x200B;e&#x200B;r&#x200B;n&#x200B;e&#x200B;r&#x200B;g&#x200B;e&#x200B;b&#x200B;n&#x200B;i&#x200B;s&#x200B;s&#x200B;e&#x200B;I&#x200B;m&#x200B;D&#x200B;S&#x200B;</entry>
+                  <entry>XHS-0033 Im Feld 'lernergebnisse' muss entweder 'beschreibung' oder 'beschreibungAlsHTML' angegeben werden. Die Felder 'umfangInSWS', 'modulbeschreibungNachKMK' und 'versionDesModulhandbuchs' dürfen im Diploma Supplement nicht angegeben werden.</entry>
+               </row>
+               <row>
+                  <entry align="left">
+                     <para>
+                        <emphasis role="codebf">(exists(*:beschreibung) or exists(*:beschreibungAlsHTML))</emphasis>
+                     </para>
+                     <para>
+                        <emphasis role="codebf">and empty(*:umfangInSWS)</emphasis>
+                     </para>
+                     <para>
+                        <emphasis role="codebf">and empty(*:modulbeschreibungNachKMK)</emphasis>
+                     </para>
+                     <para>
+                        <emphasis role="codebf">and empty(*:versionDesModulhandbuchs)</emphasis>
+                     </para>
+                  </entry>
+               </row>
+               <row>
+                  <entry namest="id" nameend="regel">
+                     <emphasis role="codebf">xhs:studierende</emphasis>
+                  </entry>
+               </row>
+               <row>
+                  <entry morerows="1">S&#x200B;C&#x200B;H&#x200B;-&#x200B;X&#x200B;H&#x200B;S&#x200B;-&#x200B;0&#x200B;0&#x200B;3&#x200B;4&#x200B;-&#x200B;g&#x200B;e&#x200B;b&#x200B;u&#x200B;r&#x200B;t&#x200B;s&#x200B;d&#x200B;a&#x200B;t&#x200B;u&#x200B;m&#x200B;I&#x200B;m&#x200B;D&#x200B;S&#x200B;</entry>
+                  <entry>XHS-0034 Im Diploma Supplement muss das Geburtsdatum der studierenden Person angegeben werden.</entry>
+               </row>
+               <row>
+                  <entry align="left">
+                     <para>
+                        <emphasis role="codebf">exists(*:studierende/*:geburt/*:datum)</emphasis>
+                     </para>
+                  </entry>
+               </row>
+            </tbody>
+         </tgroup>
+      </informaltable>
+   </section>
 </section>
