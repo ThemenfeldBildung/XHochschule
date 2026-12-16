@@ -403,7 +403,7 @@
             y1="306"
             x2="33"
             y2="402"
-            class="type-structure-optional"/>
+            class="type-structure-required"/>
       <g transform="translate(55,480)">
          <rect width="119.703125" height="18" class="element-upper"/>
          <rect width="119.703125" height="18" y="18" class="element-lower"/>
@@ -423,12 +423,12 @@
             fill="black"
             x="53"
             y="496"
-            text-anchor="end">0..2</text>
+            text-anchor="end">0..*</text>
       <line x1="33"
             y1="402"
             x2="33"
             y2="498"
-            class="type-structure-optional"/>
+            class="type-structure-required"/>
       <g transform="translate(55,528)">
          <rect width="137.78125" height="18" class="element-upper"/>
          <rect width="137.78125" height="18" y="18" class="element-lower"/>
@@ -443,17 +443,17 @@
             y1="546"
             x2="55"
             y2="546"
-            class="type-structure-optional"/>
+            class="type-structure-required"/>
       <text font-size="11"
             fill="black"
             x="53"
             y="544"
-            text-anchor="end">0..1</text>
+            text-anchor="end">1..*</text>
       <line x1="33"
             y1="498"
             x2="33"
             y2="546"
-            class="type-structure-optional"/>
+            class="type-structure-required"/>
       <circle cx="15"
               cy="18"
               r="10"
