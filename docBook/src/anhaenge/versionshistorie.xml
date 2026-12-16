@@ -1,19 +1,99 @@
-<?xml version="1.0" standalone="yes" ?>
+<?xml version="1.0" standalone="yes"?>
 <?xml-model href="http://www.oasis-open.org/docbook/xml/5.0/rng/docbookxi.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <!DOCTYPE appendix [
     <!ENTITY % complete SYSTEM "../../ent/complete.ent">
     %complete;
 ]>
-<appendix version="5" xml:id="anhang.historie" xml:lang="de" xmlns="http://docbook.org/ns/docbook"
+<appendix version="5" xml:id="anhang.historie" xml:lang="de"
+    xmlns="http://docbook.org/ns/docbook"
     xmlns:xlink="http://www.w3.org/1999/xlink">
     <info>
         <title>Versionshistorie</title>
     </info>
     <para> In der Versionshistorie werden die wesentlichen Änderungen der aktuellen Version zu
         Vorversionen der Spezifikation dargestellt. </para>
+    <sect1 xml:id="spezifikation.anhang.versionshistorie130">
+        <info>
+            <title>Version 1.3</title>
+        </info>
+        <!-- Veröffentlichungsdatum vor dem Release ergänzen: 14.12.2026 oder 15.12.2026.
+             Dafür an dieser Stelle ein para-Element wie im Abschnitt zu Version 1.2 einfügen. -->
+        <sect2>
+            <title>Wesentliche Änderungen in Version 1.3</title>
+            <simplesect>
+                <title>BAföG-Bescheinigungen und Rentenbescheinigung</title>
+                <para>Die bisherige ImmatrikulationsbescheinigungBAfoeGP9 wurde durch die
+            BAfoeGBescheinigungP9 ersetzt und an den Vorgaben des BAföG-Formulars 02
+            ausgerichtet. Die BAfoeGBescheinigungP48 wurde entsprechend dem BAföG-Formular 05
+            neu aufgenommen. Die Rentenbescheinigung wurde gemäß DRV-Formular V0510
+            überarbeitet.</para>
+            </simplesect>
+            <simplesect>
+                <title>Datentypen im Diploma Supplement und Signaturpflicht</title>
+                <para>Im Diploma Supplement werden für die Angaben zur studierenden Person und zu den
+            beteiligten Hochschulen sowie für die Lernergebnisse bestehende XHochschule-Datentypen
+            nachgenutzt. Die Verwendung der Klasse „Leistungsbeschreibung“ für die Lernergebnisse
+            wurde durch eine Schematron-Regel eingeschränkt. Für Bescheinigungen und
+            Bildungsnachweise ist mindestens eine Signatur verpflichtend. Angaben zur Verifikation
+            bleiben optional.</para>
+            </simplesect>
+            <simplesect>
+                <title>Präzisierungen und Ergänzungen im Spezifikationsdokument</title>
+                <para>Im Spezifikationsdokument wurde präzisiert, dass XHochschule Dokumente und keinen
+            klassischen Nachrichtenaustausch spezifiziert. Die Bezeichnung „Nachricht“ wurde in
+            den entsprechenden generierten Texten durch „Dokument“ ersetzt. Die Sammelantworten
+            aus der Kommentierung der Version 1.2 wurden im Kapitel „Erläuterungen“
+            aufgenommen.</para>
+            </simplesect>
+            <simplesect>
+                <title>Codelisten im XRepository</title>
+                <para>Die Einträge der externen Typ-3-Codelisten im XRepository wurden redaktionell
+            überarbeitet. Nicht mehr verwendete Codelistenversionen wurden als „veraltet“
+            gekennzeichnet.</para>
+            </simplesect>
+        </sect2>        
+        <sect2>
+            <title>Liste der umgesetzten Tickets</title>
+            <itemizedlist>
+                <listitem>
+                    <para>XHS-675: Umgang mit veralteten Codelistenversionen im XRepository festlegen</para>
+                </listitem>
+                <listitem>
+                    <para>XHS-708: Nicht mehr verwendete Codelistenversionen im XRepository als „veraltet“ kennzeichnen</para>
+                </listitem>
+                <listitem>
+                    <para>XHS-736: Spezifikation anpassen: kein klassischer Nachrichtenaustausch</para>
+                </listitem>
+                <listitem>
+                    <para>XHS-740: Redaktionelle Prüfung der Typ3-CLs im XRepository</para>
+                </listitem>
+                <listitem>
+                    <para>XHS-742: Spezifikation: Umbenennung der Bezeichnung „Nachricht“ zu „Dokument“</para>
+                </listitem>
+                <listitem>
+                    <para>XHS-760: ImmatrikulationsbescheinigungBAfoeGP9 durch BAfoeGBescheinigungP9 gemäß BAföG-Formular 02 ersetzen</para>
+                </listitem>
+                <listitem>
+                    <para>XHS-761: Neues XHS-Dokument BAfoeGBescheinigungP48 erstellen</para>
+                </listitem>
+                <listitem>
+                    <para>XHS-762: Rentenbescheinigung gemäß DRV-Formular V0510 überarbeiten</para>
+                </listitem>
+                <listitem>
+                    <para>XHS-764: Zentrale Erkenntnisse (Sammelantworten) aus Kommentierung XHS 1.2 in PDF-Spezifikation aufnehmen</para>
+                </listitem>
+                <listitem>
+                    <para>XHS-765: Mindestens eine Signatur in Bescheinigungen und Bildungsnachweisen verpflichtend machen; Verifikation optional belassen</para>
+                </listitem>
+                <listitem>
+                    <para>XHS-766: Bestehende Datentypen Studierender, Hochschule und Leistungsbeschreibung im Diploma Supplement nachnutzen</para>
+                </listitem>
+            </itemizedlist>
+        </sect2>
+    </sect1>
     <sect1 xml:id="spezifikation.anhang.versionshistorie120">
         <info>
-            <title>Version 1.2</title>
+            <title>Version 1.2 </title>
         </info>
         <para>Veröffentlichungsdatum: 12.11.2025</para>
         <sect2>
@@ -88,179 +168,6 @@
                 </listitem>
                 <listitem>
                     <para>XHS-735: Differenz in Spezifikation zu anderen Vorhaben anpassen</para>
-                </listitem>
-            </itemizedlist>
-        </sect2>
-    </sect1>
-    <sect1 xml:id="spezifikation.anhang.versionshistorie110">
-        <info>
-            <title>Version 1.1</title>
-        </info>
-        <para>Veröffentlichungsdatum: 25.02.2025</para>
-        <sect2>
-            <title>Strukturelle Änderungen</title>
-            <simplesect>
-                <title>Codelisten</title>
-                <para>Die Codeliste „Lernzeitmodell“ wird zukünftig von XBildung bezogen und nicht
-                    mehr in XHochschule bereitgestellt. Die Codelistenwerte haben sich nicht
-                    geändert.</para>
-                <para>Die aktuellen Versionen der Destatis-Codelisten „Beurlaubungsgrund“,
-                    „Hochschulsignatur“ und „Fächerschlüssel“ wurden referenziert.</para>
-                <para>Ergänzend zur bereits in Version XHochschule 0.95 erfolgten Änderung der
-                    Codelisten "Beurlaubungsgrund", "Fächerschlüssel" und "Hochschulsignatur" von
-                    Typ 1 auf Typ 3 ist diese Änderung nun auch in der Beschreibung der Codelisten
-                    reflektiert. Der Bezugslink zu Statistik Nord verweist nun auf eine
-                    übergreifende Seite, auf der die Downloads aller Versionen zu finden
-                    sind.</para>
-                <para>Alle Codelisten wurde nach ihrer Anpassung an eine neue einheitliche
-                    Versionierung geprüft. Ein Abschnitt zur Erklärung dieser Änderung wurde in
-                    Kapitel <link linkend="modellierung.wichtigeHinweiseZurImplementierung"> II. 2
-                        Wichtige Hinweise zur Implementierung</link> eingeführt.</para>
-            </simplesect>
-            <simplesect>
-                <title>Beziehung zu externen Modellen</title>
-                <para>Die Nachnutzung von XÖV-Kernkomponenten wurde systematisch geprüft. "Zeitraum"
-                    wird zukünftig als XÖV-Kernkomponente eingebunden und nicht mehr über
-                    XBildung.</para>
-                <para>Die Klasse „Dokument“ wurde als Klasse in XHochschule modelliert und wird
-                    zukünftig nicht mehr von XBildung nachgenutzt.</para>
-                <para>Die Einbindung der Namensraumpräfixe in den Instanzdateien wurde
-                    korrigiert.</para>
-                <para>Das Kapitel "Grundlegende Designentscheidungen" wurde entfernt. Dieses ist
-                    jetzt übergreifend für alle Vorhaben im XBildungsmodell zu finden. Eine
-                    entsprechende Verlinkung wurde in der XHochschule-Spezifikation im Kapitel <link
-                        linkend="spezifikation.leitfadenFachlicheModellierung">Leitfaden zur
-                        fachlichen Modellierung: Wie lese ich dieses Dokument?</link>
-                    hinzugefügt.</para>
-            </simplesect>
-            <simplesect>
-                <title>Schematron</title>
-                <para>Die Schematron-Regel zur logischen Prüfung des Verbots leerer Elemente wurde
-                    entfernt um der gemeinsamen Handhabung der XBildung-Projekte zu
-                    entsprechen.</para>
-                <para>Eine fehlerhafte Regel zum „Lernzeitmodell“ wurde korrigiert.</para>
-                <para>Die Gesamtdarstellung der Schematron-Regeln wurde im Hinblick auf
-                    Verständlichkeit überarbeitet.</para>
-                <para>Ein Satz zur Relevanz von Schematron wurde im Abschnitt <link
-                        linkend="modellierung.wichtigeHinweiseZurImplementierung">Wichtige Hinweise
-                        zur Implementierung</link> eingefügt.</para>
-                <para>Die Codelistenwerte der Klasse "Note" wurden in den Schematronregeln
-                    erweitert. Werte von A-F mit den optionalen Zusätzen (+/-) sind jetzt
-                    möglich.</para>
-                <para>Die Schemavalidierungen der Instanznachrichten wurden erneut überprüft und
-                    validiert.</para>
-            </simplesect>
-        </sect2>
-        <sect2>
-            <title>Änderungen am Modell</title>
-            <simplesect>
-                <title>Nachweis „Diploma Supplement“</title>
-                <para>Das Diploma Supplement wurde um optionale Felder erweitert, die die Angabe von
-                    Codelistenwerten für "Sprache" sowie für mehrere Elemente von "Dauer und Ebene
-                    der Qualifikation" und "Erzielte Ergebnisse" ermöglichen. Hiermit soll die
-                    Konsistenz und die Interoperabilität des Datenmodells erhöht werden.</para>
-            </simplesect>
-            <simplesect>
-                <title>Änderungen in Klasse „Leistung"</title>
-                <para>Ein neues Feld zur Angabe einer lehrenden oder prüfenden Person in Bezug auf
-                    eine Leistung wurde eingeführt.</para>
-                <para>Die Beschreibung der „Leistungsart“ wurde präzisiert.</para>
-                <para>Die Beschreibungen von „Leistungsstatus“, „Leistungsbenotungsstatus“ und
-                    „Benotet“ wurden präzisiert, um ihren logischen Zusammenhang zu
-                    verdeutlichen.</para>
-                <para>Der Datentyp von "semesterDerLeistungserbringung" wurde geändert auf
-                    xhs:Studienzeitraum, um eine automatisierte Auswertung zu gewährleisten.</para>
-            </simplesect>
-        </sect2>
-        <sect2>
-            <title>Sonstiges</title>
-            <para>Die URIs aller Codelisten wurden auf Übereinstimmung mit dem XRepository geprüft.
-                Es wurden keine Auffälligkeiten festgestellt.</para>
-        </sect2>
-        <sect2>
-            <title>Liste der umgesetzten Tickets</title>
-            <itemizedlist>
-                <listitem>
-                    <para> XHS-630 Darstellung von Schematron-Regeln überarbeiten </para>
-                </listitem>
-                <listitem>
-                    <para> XHS-647 Systematisch Prüfen: Rückmeldung aus CaMS-Gesprächen zu XHS v
-                        0.95 </para>
-                </listitem>
-                <listitem>
-                    <para> XHS-657 Leistungsarten inhaltlich definieren</para>
-                </listitem>
-                <listitem>
-                    <para> XHS-662 Diploma Supplement stärker strukturiert modellieren </para>
-                </listitem>
-                <listitem>
-                    <para> XHS-676 Prüfen: zeigeNamensraumpraefix </para>
-                </listitem>
-                <listitem>
-                    <para> XHS-678 "4,0-Bescheinigung" - noch nicht endgültig benotete Leistung als
-                        bestanden kennzeichnen können </para>
-                </listitem>
-                <listitem>
-                    <para> XHS-679 Neue Version von Destatis-Codelisten einbinden </para>
-                </listitem>
-                <listitem>
-                    <para> XHS-680 Verlinkung zum Glossar anpassen / Vereinheitlichung mit XBD
-                    </para>
-                </listitem>
-                <listitem>
-                    <para> XHS-681 Anpassen der Anleitung für Schematron-Prüfung nach XBildung
-                    </para>
-                </listitem>
-                <listitem>
-                    <para> XHS-685 Tabelle der Schematron-Regeln: Spalten umbenennen </para>
-                </listitem>
-                <listitem>
-                    <para> XHS-686 Fehlerhafte Schematronregel "Lernzeitmodell" korrigieren</para>
-                </listitem>
-                <listitem>
-                    <para> XHS-687 RDF-Erzeugung aktualisieren </para>
-                </listitem>
-                <listitem>
-                    <para> XHS-688 Modellierung von Ausstellungsort in XHS-Dokumenten überarbeiten
-                    </para>
-                </listitem>
-                <listitem>
-                    <para> XHS-690 Codelisten-URNs auf Konsistenz mit XRepository prüfen </para>
-                </listitem>
-                <listitem>
-                    <para> XHS-695 Versionsangaben bei externen Codelisten überprüfen und ggf.
-                        nachziehen </para>
-                </listitem>
-                <listitem>
-                    <para> XHS-698 Feld "Prüfende/Lehrende" bei Leistungen hinzufügen </para>
-                </listitem>
-                <listitem>
-                    <para>XHS-699 Schemavalidierung der Instanznachrichten überprüfen</para>
-                </listitem>
-                <listitem>
-                    <para> XHS-700 Einheitlich "Ortsangabe" verwenden </para>
-                </listitem>
-                <listitem>
-                    <para> XHS-704 Konsistente Nachnutzung von XBD- und XÖV-Datentypen sicherstellen
-                    </para>
-                </listitem>
-                <listitem>
-                    <para> XHS-705 Codeliste "Lernzeitmodell" von XBD neu einbinden </para>
-                </listitem>
-                <listitem>
-                    <para>XHS-706 Alternative Repräsentation von "note"</para>
-                </listitem>
-                <listitem>
-                    <para>XHS-707 Datentyp anpassen für "semesterDerLeistungserbringung" </para>
-                </listitem>
-                <listitem>
-                    <para>XHS-709 Kapitel "Grundlegende Designentscheidungen" überarbeiten</para>
-                </listitem>
-                <listitem>
-                    <para>XHS-710 Destatis Codelisten prüfen</para>
-                </listitem>
-                <listitem>
-                    <para>XHS-714 Versionierung von Codelisten an neue Systematik anpassen</para>
                 </listitem>
             </itemizedlist>
         </sect2>

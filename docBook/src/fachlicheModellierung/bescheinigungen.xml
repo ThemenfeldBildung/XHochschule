@@ -6,8 +6,10 @@
     </info>
     <include href="../../build/docBook/dokumente/anhang/xsd/xhochschule-bescheinigungen.xsd.xml" xmlns="http://www.w3.org/2001/XInclude" />
 	<include href="../../build/docBook/dokumente/xhochschule/bescheinigungen/immatrikulationsbescheinigung.xml" xmlns="http://www.w3.org/2001/XInclude" />
-    <include href="../../build/docBook/dokumente/xhochschule/bescheinigungen/immatrikulationsbescheinigungBAfoeGP9.xml" xmlns="http://www.w3.org/2001/XInclude" />
+    <include href="../../build/docBook/dokumente/xhochschule/bescheinigungen/studienverlaufsbescheinigung.xml" xmlns="http://www.w3.org/2001/XInclude" />
     <include href="../../build/docBook/dokumente/xhochschule/bescheinigungen/exmatrikulationsbescheinigung.xml" xmlns="http://www.w3.org/2001/XInclude" />
-	<include href="../../build/docBook/dokumente/xhochschule/bescheinigungen/rentenbescheinigung.xml" xmlns="http://www.w3.org/2001/XInclude" />
-	<include href="../../build/docBook/dokumente/xhochschule/bescheinigungen/studienverlaufsbescheinigung.xml" xmlns="http://www.w3.org/2001/XInclude" />
+    <include href="../../build/docBook/dokumente/xhochschule/bescheinigungen/BAfoeGBescheinigungP9.xml" xmlns="http://www.w3.org/2001/XInclude" />
+    <include href="../../build/docBook/dokumente/xhochschule/bescheinigungen/BAfoeGBescheinigungP48.xml" xmlns="http://www.w3.org/2001/XInclude" />
+    <include href="../../build/docBook/dokumente/xhochschule/bescheinigungen/rentenbescheinigung.xml" xmlns="http://www.w3.org/2001/XInclude" />
+	
 </section>

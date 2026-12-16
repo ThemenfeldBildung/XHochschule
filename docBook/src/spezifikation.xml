@@ -10,19 +10,20 @@
         <subtitle>Version &version; &version_title;</subtitle>
         <abstract>
             <para>Fassung: &fassung;</para>
-            <para>Herausgeber: Land Sachsen-Anhalt</para>
-            <para>Lizenz: CC BY 4.0 "]init[ AG im Auftrag des Landes Sachsen-Anhalt"</para>
+            <para>Herausgeber: Kultusministerkonferenz</para>
+            <para>Lizenz: CC BY 4.0 "]init[ AG im Auftrag der Bundesrepublik Deutschland"</para>
             <para>Bezugsort: <link xlink:href="http://&fachmodul_in_uri;.de/def/&fachmodul_in_uri;/&version;/spec/&fachmodul_kurz;_spezifikation_&version;.pdf" xmlns:xlink="http://www.w3.org/1999/xlink">http://&fachmodul_in_uri;.de/def/&fachmodul_in_uri;/&version;/spec/&fachmodul_kurz;_spezifikation_&version;.pdf</link></para>
         </abstract>
     </info>
     <part version="5" xml:id="spezifikation.einleitung" xml:lang="de" xmlns="http://docbook.org/ns/docbook">
-        <info>
-            <title>Einleitung</title>
-        </info>
-        <include href="einleitung/hintergrundZuXHochschule.xml" xmlns="http://www.w3.org/2001/XInclude" />
-        <include href="einleitung/dieHochschuljourney.xml" xmlns="http://www.w3.org/2001/XInclude" />
-        <include href="einleitung/spezifikationXHochschule.xml" xmlns="http://www.w3.org/2001/XInclude" />
-    </part>
+    <info>
+        <title>Einleitung</title>
+    </info>
+    <include href="einleitung/hintergrundZuXHochschule.xml" xmlns="http://www.w3.org/2001/XInclude" />
+    <include href="einleitung/dieHochschuljourney.xml" xmlns="http://www.w3.org/2001/XInclude" />
+    <include href="einleitung/spezifikationXHochschule.xml" xmlns="http://www.w3.org/2001/XInclude" />
+    <include href="einleitung/erlaeuterungen.xml" xmlns="http://www.w3.org/2001/XInclude" />
+</part>
     <part version="5" xml:id="spezifikation.fachlicheModellierung" xml:lang="de" xmlns="http://docbook.org/ns/docbook">
         <info>
             <title>Fachliche Modellierung</title>

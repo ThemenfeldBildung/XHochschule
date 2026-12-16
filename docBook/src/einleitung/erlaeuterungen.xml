@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" version="5" xml:id="spezifikation.einleitung.erlaeuterungen" xml:lang="de">
+  <info>
+    <title>Erläuterungen</title>
+  </info>
+  <section xml:id="spezifikation.einleitung.erlaeuterungen.sammelantworten120">
+    <title>Sammelantworten aus der Kommentierung der Version 1.2</title>
+    <para>Die folgenden Sammelantworten dokumentieren die Ergebnisse der Kommentierung der Version 1.2. Aussagen zu geplanten Änderungen geben den damaligen Planungsstand wieder. Der in Version 1.3 umgesetzte Stand ist den jeweiligen Modell- und Dokumentbeschreibungen zu entnehmen.</para>
+    <section xml:id="spezifikation.einleitung.erlaeuterungen.sammelantwort256">
+      <title>Sammelantwort: Sinn und Zweck von Datenfeldern in XHochschule</title>
+      <para>
+        <link xlink:href="https://github.com/OZG-TFBildung/xhochschule/issues/256">Sammelantwort auf GitHub</link>
+      </para>
+      <para>Die XHochschule-Spezifikation enthält bewusst nur solche Datenfelder, die für den digitalen Datenaustausch innerhalb der aktuellen Anwendungsfälle von XHochschule <link
+        linkend="spezifikation.einleitung.dieHochschuljourney">(siehe I.2)</link> benötigt werden.</para>
+      <para>Es handelt sich dabei also immer Daten, die in der vernetzten Registerlandschaft von konkreten Empfängern wie Hochschulen oder Behörden zu einem vorgegebenen Zweck dediziert softwareseitig ausgewertet und weiterverarbeitet werden können bzw. sollen.</para>
+      <para>Die reine Nachbildung von PDF- oder Papierdokumenten, wie z.B. der Immatrikulationsbescheinigung wie sie an verschiedenen Hochschulen gebräuchlich ist, ist demnach nicht im Scope von XHochschule. Halten Sie dazu bei Bedarf gerne Rücksprache mit Ihrem CaMS-Hersteller.</para>
+      <para>Ebenso ist die Digitalisierung von anderweitig bestehenden Prozessen (z.B. hochschulinternen Prozessen) nicht im Scope von XHochschule. Halten Sie auch dazu bei Bedarf gerne Rücksprache mit Ihrem CaMS-Hersteller.</para>
+      <para>Hinweis:
+Im Rahmen der Kommentierung der XHS-Spezifikation Version 1.2 kam es zu einer Vielzahl von wiederkehrenden Fragestellungen und Vorschlägen, die sich inhaltlich am besten gebündelt beantworten lassen. Um dies übersichtlich zu gestalten verwenden wir Issues mit dem Prefix "Sammelantwort:" sowie das Label "Sammelantwort zur Kommentierung XHS v1.2". Einzelne Rückmeldungen, bzw. Issues werden mit Verweis auf solche Sammelantworten in den Kommentaren beantwortet. Die Sammelantworten basieren auf Erkenntnissen aus Ihren Rückmeldungen zur Spezifikation XHS v1.2 sowie auf Ergebnissen aus Expertenrunden. Die Sammelantworten entstehen unter der Leitung der Arbeitsgruppe „OZG - Lebenslage Studium" der Kultusministerkonferenz.</para>
+    </section>
+    <section xml:id="spezifikation.einleitung.erlaeuterungen.sammelantwort257">
+      <title>Sammelantwort: Keine Prüfung von fachlichen Inhalten durch XHochschule</title>
+      <para>
+        <link xlink:href="https://github.com/OZG-TFBildung/xhochschule/issues/257">Sammelantwort auf GitHub</link>
+      </para>
+      <para>In einigen Rückmeldung wird darauf hingewiesen, dass es zu Problemen führen kann, wenn das XHS-Datenmodell inhaltlich widersprüchliche Angaben nicht verhindert. So ist es gemäß XHS-Spezifikation möglich Informationen wie Ort: München, Staat: UK - oder: Studiengang: Germanistik, Modul: Algebra II anzugeben.</para>
+      <para>Es ist jedoch nicht Aufgabe des Standards XHochschule, logische Widersprüche auszuschließen, geschweige denn eine fachliche Prüfung von Inhalten auf Logik oder Korrektheit zu gewährleisten. Die Umsetzung solcher fachlichen Anforderungen ist ggf. Aufgabe von Campus Management Systemen. Halten Sie dazu bei Bedarf gerne Rücksprache mit Ihrem CaMS-Hersteller.</para>
+      <para>Hinweis:
+Im Rahmen der Kommentierung der XHS-Spezifikation Version 1.2 kam es zu einer Vielzahl von wiederkehrenden Fragestellungen und Vorschlägen, die sich inhaltlich am besten gebündelt beantworten lassen. Um dies übersichtlich zu gestalten verwenden wir Issues mit dem Prefix "Sammelantwort:" sowie das Label "Sammelantwort zur Kommentierung XHS v1.2". Einzelne Rückmeldungen, bzw. Issues werden mit Verweis auf solche Sammelantworten in den Kommentaren beantwortet. Die Sammelantworten basieren auf Erkenntnissen aus Ihren Rückmeldungen zur Spezifikation XHS v1.2 sowie auf Ergebnissen aus Expertenrunden. Die Sammelantworten entstehen unter der Leitung der Arbeitsgruppe „OZG - Lebenslage Studium" der Kultusministerkonferenz.</para>
+    </section>
+    <section xml:id="spezifikation.einleitung.erlaeuterungen.sammelantwort255">
+      <title>Sammelantwort: Neue Modellierung der Klasse Leistung</title>
+      <para>
+        <link xlink:href="https://github.com/OZG-TFBildung/xhochschule/issues/255">Sammelantwort auf GitHub</link>
+      </para>
+      <para>Die Klasse Leistung ist in XHochschule bislang generisch und rekursiv modelliert worden, um der vorhandenen Vielfalt und Verwendung von Leistungsarten und deren Strukturen an Hochschulen Rechnung zu tragen und so einen Datenaustausch zu ermöglichen.</para>
+      <para>Andererseits zeigen die Rückmeldungen zur Spezifikation XHochschule Version 1.2: Die Ambiguität der Nutzungsmöglichkeiten der Klasse Leistung führt zu offenen Fragen und dem Wunsch nach Normierung, um ein besseres gemeinsames Verständnis von Hochschulleistungen herzustellen und Einheitlichkeit in der Interpretation, z.B. bei der Anerkennung von Leistungen zu gewährleisten.</para>
+      <para>Aus diesem Grund soll eine Normierung der Klasse Leistung mit Blick auf das Jahr 2029 angestrebt werden. Ziel ist es, dass XHS-Bildungsnachweise (Hochschulabschlusszeugnis, Transcript of Records und Diploma Supplement) bundesweit einheitlich ausgestellt werden können.</para>
+      <para>Im Zuge der Neugestaltung der Klasse Leistung sollen neben der Neustrukturierung dann inhaltliche Änderungsvorschläge (z.B. für weitere Datenfelder oder Leistungsarten) für die Klasse Leistung konsolidiert und insgesamt berücksichtigt werden.</para>
+      <para>Für das anstehende Release XHochschule Version 1.3 wird es somit noch keine Änderungen an der Klasse Leistung geben.</para>
+      <para>Hinweis:
+Im Rahmen der Kommentierung der XHS-Spezifikation Version 1.2 kam es zu einer Vielzahl von wiederkehrenden Fragestellungen und Vorschlägen, die sich inhaltlich am besten gebündelt beantworten lassen. Um dies übersichtlich zu gestalten verwenden wir Issues mit dem Prefix "Sammelantwort:" sowie das Label "Sammelantwort zur Kommentierung XHS v1.2". Einzelne Rückmeldungen, bzw. Issues werden mit Verweis auf solche Sammelantworten in den Kommentaren beantwortet. Die Sammelantworten basieren auf Erkenntnissen aus Ihren Rückmeldungen zur Spezifikation XHS v1.2 sowie auf Ergebnissen aus Expertenrunden. Die Sammelantworten entstehen unter der Leitung der Arbeitsgruppe „OZG - Lebenslage Studium" der Kultusministerkonferenz.</para>
+    </section>
+    <section xml:id="spezifikation.einleitung.erlaeuterungen.sammelantwort251">
+      <title>Sammelantwort: BAfoeGBescheinigungP9 ersetzt ImmatrikulationsbescheinigungBAfoeGP9</title>
+      <para>
+        <link xlink:href="https://github.com/OZG-TFBildung/xhochschule/issues/251">Sammelantwort auf GitHub</link>
+      </para>
+      <para>Für den Anwendungsfall: Studierende Person beantragt zum ersten Mal eine staatliche Studienfinanzierung soll das bisherige XHS-Dokument ImmatrikulationsbescheinigungBAfoeGP9 ersetzt werden durch das neue XHS-Dokument BAfoeGBescheinigungP9.</para>
+      <para>Diese Bescheinigung soll sich strikt orientieren an den Vorgaben des BAföG-Formulars 02 – Bescheinigung nach § 9 BAföG.</para>
+      <para>Die Anpassung ist geplant für XHS Version 1.3</para>
+      <para>Hinweis:
+Im Rahmen der Kommentierung der XHS-Spezifikation Version 1.2 kam es zu einer Vielzahl von wiederkehrenden Fragestellungen und Vorschlägen, die sich inhaltlich am besten gebündelt beantworten lassen. Um dies übersichtlich zu gestalten verwenden wir Issues mit dem Prefix "Sammelantwort:" sowie das Label "Sammelantwort zur Kommentierung XHS v1.2". Einzelne Rückmeldungen, bzw. Issues werden mit Verweis auf solche Sammelantworten in den Kommentaren beantwortet. Die Sammelantworten basieren auf Erkenntnissen aus Ihren Rückmeldungen zur Spezifikation XHS v1.2 sowie auf Ergebnissen aus Expertenrunden. Die Sammelantworten entstehen unter der Leitung der Arbeitsgruppe „OZG - Lebenslage Studium" der Kultusministerkonferenz.</para>
+    </section>
+    <section xml:id="spezifikation.einleitung.erlaeuterungen.sammelantwort252">
+      <title>Sammelantwort: Neues XHS-Dokument BAfoeGBescheinigungP48</title>
+      <para>
+        <link xlink:href="https://github.com/OZG-TFBildung/xhochschule/issues/252">Sammelantwort auf GitHub</link>
+      </para>
+      <para>Für den Anwendungsfall: Studierende Person belegt den regelgerechten Fortgang ihres Studiums ab dem 5. Fachsemester soll ein neues XHS-Dokument BAfoeGBescheinigungP48 in die Spezifikation aufgenommen werden</para>
+      <para>Diese Bescheinigung soll sich strikt orientieren an den Vorgaben des BAföG-Formulars 05 – Leistungsbescheinigung nach § 48 BAföG.</para>
+      <para>Die Anpassung ist geplant für XHS Version 1.3</para>
+      <para>Hinweis:
+Im Rahmen der Kommentierung der XHS-Spezifikation Version 1.2 kam es zu einer Vielzahl von wiederkehrenden Fragestellungen und Vorschlägen, die sich inhaltlich am besten gebündelt beantworten lassen. Um dies übersichtlich zu gestalten verwenden wir Issues mit dem Prefix "Sammelantwort:" sowie das Label "Sammelantwort zur Kommentierung XHS v1.2". Einzelne Rückmeldungen, bzw. Issues werden mit Verweis auf solche Sammelantworten in den Kommentaren beantwortet. Die Sammelantworten basieren auf Erkenntnissen aus Ihren Rückmeldungen zur Spezifikation XHS v1.2 sowie auf Ergebnissen aus Expertenrunden. Die Sammelantworten entstehen unter der Leitung der Arbeitsgruppe „OZG - Lebenslage Studium" der Kultusministerkonferenz.</para>
+    </section>
+    <section xml:id="spezifikation.einleitung.erlaeuterungen.sammelantwort253">
+      <title>Sammelantwort: Überarbeitung der Rentenbescheinigung gemäß DRV-Formular V0510</title>
+      <para>
+        <link xlink:href="https://github.com/OZG-TFBildung/xhochschule/issues/253">Sammelantwort auf GitHub</link>
+      </para>
+      <para>Für den Anwendungsfall: Geltendmachung von Rentenansprüchen bei der Deutschen Rentenversicherung soll das XHS-Dokument Rentenbescheinigung so überarbeitet werden, dass es sich strikt orientiert an den Vorgaben von DRV-Formular V0510.</para>
+      <para>Die Anpassung ist geplant für XHS Version 1.3</para>
+      <para>Hinweis:
+Im Rahmen der Kommentierung der XHS-Spezifikation Version 1.2 kam es zu einer Vielzahl von wiederkehrenden Fragestellungen und Vorschlägen, die sich inhaltlich am besten gebündelt beantworten lassen. Um dies übersichtlich zu gestalten verwenden wir Issues mit dem Prefix "Sammelantwort:" sowie das Label "Sammelantwort zur Kommentierung XHS v1.2". Einzelne Rückmeldungen, bzw. Issues werden mit Verweis auf solche Sammelantworten in den Kommentaren beantwortet. Die Sammelantworten basieren auf Erkenntnissen aus Ihren Rückmeldungen zur Spezifikation XHS v1.2 sowie auf Ergebnissen aus Expertenrunden. Die Sammelantworten entstehen unter der Leitung der Arbeitsgruppe „OZG - Lebenslage Studium" der Kultusministerkonferenz.</para>
+    </section>
+    <section xml:id="spezifikation.einleitung.erlaeuterungen.sammelantwort254">
+      <title>Sammelantwort: Prüfung des Anspruchs auf Waisenrente gemäß DRV-Formular R0616</title>
+      <para>
+        <link xlink:href="https://github.com/OZG-TFBildung/xhochschule/issues/254">Sammelantwort auf GitHub</link>
+      </para>
+      <para>Für den Anwendungsfall: Prüfung des Anspruchs auf Waisenrente soll zukünftig ein neues XHS-Dokument in die XHS-Spezifikation aufgenommen werden, das sich strikt orientiert an den Vorgaben von DRV-Formular R0616.</para>
+      <para>Hinweis:
+Im Rahmen der Kommentierung der XHS-Spezifikation Version 1.2 kam es zu einer Vielzahl von wiederkehrenden Fragestellungen und Vorschlägen, die sich inhaltlich am besten gebündelt beantworten lassen. Um dies übersichtlich zu gestalten verwenden wir Issues mit dem Prefix "Sammelantwort:" sowie das Label "Sammelantwort zur Kommentierung XHS v1.2". Einzelne Rückmeldungen, bzw. Issues werden mit Verweis auf solche Sammelantworten in den Kommentaren beantwortet. Die Sammelantworten basieren auf Erkenntnissen aus Ihren Rückmeldungen zur Spezifikation XHS v1.2 sowie auf Ergebnissen aus Expertenrunden. Die Sammelantworten entstehen unter der Leitung der Arbeitsgruppe „OZG - Lebenslage Studium" der Kultusministerkonferenz.</para>
+    </section>
+  </section>
+</chapter>

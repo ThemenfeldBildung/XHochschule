@@ -25,11 +25,12 @@
                             Angaben generellen Charakters enthält.</para>
                     </listitem>
                     <listitem>
-                        <para>Die gemeinsame Basis von XBildung für alle XÖV-Vorhaben im Bildungsbereich:
-                            XHochschule verwendet gemeinsam mit anderen Teilmodulen semantisch übergeordnete
-                            Klassen, die für XHochschule spezifisch beschränkt oder erweitert werden. Ein
-                            Beispiel hierfür ist die Klasse „Benotung“, die für alle Bereiche der Bildung
-                            nutzbar ist. </para>
+                        <para>XBildung als gemeinsame Basis von allen XÖV-Vorhaben im
+                            Bildungsbereich: XHochschule verwendet gemeinsam mit anderen
+                            XÖV-Standards im Bildungsbereich, semantisch übergeordnete Klassen, die
+                            spezifisch für XHochschule  beschränkt oder erweitert werden. Ein
+                            Beispiel hierfür ist die Klasse „Benotung“, die für alle Bereiche der
+                            Bildung nutzbar ist. </para>
                         <para></para>
                     </listitem>
                 </orderedlist>
@@ -38,8 +39,8 @@
         <varlistentry>
             <term>Versionierung</term>
             <listitem>
-                <para>Die Version einer XML-Nachricht wird über den verwendeten Namespace
-                    festgelegt. Die Versionsnummer bereits in Version 1.0 oder höher vorliegender
+                <para>Die Version einer XML-Dokument wird über den verwendeten Namespace festgelegt.
+                    Die Versionsnummer bereits in Version 1.0 oder höher vorliegender
                     XBildung-Teilvorhaben entspricht dabei immer der vorab veröffentlichten
                     Versionsnummer der XBildung-Spezifikation.</para>
                 <para>Codelisten, die mit Version 1.0 eingeführt wurden, verbleiben auf dieser Version, bis eine Änderung
@@ -53,16 +54,17 @@
         <varlistentry>
             <term>Notwendigkeit von Schematron</term>
             <listitem>
-                <para>Innerhalb der Teilvorhaben existieren Beschränkungen, die nicht über
-                    XML-Schema abgebildet werden können (z.B. das Verbieten leerer Felder). Hierzu
-                    werden mittels Schematron Geschäftsregeln festgelegt. Diese Geschäftsregeln
-                    werden mittels Schematron- und XSLT-Dateien gemeinsam mit jedem Release zur
-                    Verfügung gestellt. Erhaltene Nachrichten können mittels frei lizensierbarer
-                    Programme (Microsoft XML Notepad; Saxon Home Edition) gegen diese XSLT-Dateien
-                    validiert werden. Eine Validierung allein gegen das XML-Schema genügt nicht um
-                    den gesamten logischen Umfang des Datenmodells abzubilden. XML-Schema und Schematron werden beide zur Validierung eines XHS-konformen Dokuments benötigt.<link
-                        xlink:href="https://xbildung.de/web/validierung"
-                        > Anleitung zur Validierung mit Schematron</link>.</para>
+                <para>Die Spezifikation sieht Beschränkungen vor, die nicht über XML-Schema
+                    abgebildet werden können (z.B. das Verbieten leerer Felder). Hierzu werden
+                    mittels Schematron Geschäftsregeln festgelegt. Diese Geschäftsregeln werden in
+                    Form von Schematron- und XSLT-Dateien gemeinsam mit jedem Release zur Verfügung
+                    gestellt. Die Dokumente können mit frei lizensierbaren Programmen (Microsoft XML
+                    Notepad; Saxon Home Edition) gegen diese XSLT-Dateien validiert werden. Eine
+                    Validierung allein gegen das XML-Schema genügt nicht, um den gesamten logischen
+                    Umfang des Datenmodells abzubilden. XML-Schema und Schematron werden beide zur
+                    Validierung eines XHS-konformen Dokuments benötigt.<link
+                        xlink:href="https://xbildung.de/web/validierung"> Anleitung zur Validierung
+                        mit Schematron</link>.</para>
                 <para></para>
             </listitem>
         </varlistentry>

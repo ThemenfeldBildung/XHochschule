@@ -10,15 +10,7 @@
 		<title>Spezifikation &fachmodul;</title>
 	</info>
 	<section>
-		<title>Disclaimer</title>
-		<para>Es handelt sich bei dem vorliegenden Dokument um die Spezifikation eines
-			XÖV-Standardisierungsvorhabens. Aufgrund der Notwendigkeit der technischen
-			Verarbeitbarkeit der Begriffe wird, wo eine genderneutrale Formulierung nicht möglich
-			ist, das generische Maskulinum verwendet. Die verwendeten Personenbezeichnungen beziehen
-			sich – sofern nicht anders kenntlich gemacht – auf alle Geschlechter.</para>
-	</section>
-	<section>
-		<title>Aufbau</title>
+		<title>Aufbau der Spezifikation</title>
 		<para>Das Dokument ist in drei Teile gegliedert, einer Einleitung mit dem <link
 				linkend="spezifikation.einleitung.hintergrundZuXHochschule">Hintergrund zu
 				XHochschule</link> und der <link
@@ -26,22 +18,27 @@
 			einem inhaltlichen Kapitel zur <link linkend="spezifikation.fachlicheModellierung"
 				>fachlichen Modellierung</link> mit Klassen und Dokumenten für den Datenaustausch im
 			Hochschulwesen, sowie einem <link linkend="spezifikation.anhaenge">Anhang</link>,
-			welcher unter anderem konkrete Werte von aus der Hochschulstatistik übernommenen oder
-			eigens geschaffenen Wertelisten führt.</para>
+			welcher unter anderem konkrete Werte aus Wertelisten führt, die aus der
+			Hochschulstatistik übernommenen oder eigens geschaffenen wurden. </para>
+		<para>Es handelt sich bei dem vorliegenden Dokument um die Spezifikation eines
+			XÖV-Standardisierungsvorhabens. Aufgrund der Notwendigkeit der technischen
+			Verarbeitbarkeit der Begriffe wird an vielen Stellen in dieser Spezifikation das
+			generische Maskulinum verwendet. Die verwendeten Personenbezeichnungen beziehen sich –
+			sofern nicht anders kenntlich gemacht – auf alle Geschlechter.</para>
 	</section>
 	<section>
 		<info>
 			<title>Vorgehen zur Erarbeitung</title>
 		</info>
-		<para>Das Vorgehen bei der Erarbeitung von &fachmodul; ist transparent und partizipativ.
-			Bereits zu Beginn der Vorarbeiten von &fachmodul; wurden alle Wissenschaftsministerien
-			der Länder, Hochschulen und weitere Organisationen (wie z.B. UniAssist oder die Stiftung
-			für Hochschulzulassung (SfH)) in die Arbeiten einbezogen. Diese Vorarbeiten wurden in
-			einer Standardisierungsstrategie zusammengeführt und mit den Hochschulen, den
-			Wissenschaftsministerien der Länder und weiteren Stakeholdern abgestimmt. Im April 2020
-			begann darauf aufbauend die Dokumentation des Standardisierungsbedarfes und erste
-			Bearbeitung des Bedarfs durch Aufnahme von Umsetzungsarbeiten die in frühe Versionen
-			einer im November 2020 veröffentlichten Spezifikation mündeten. </para>
+		<para>Das Vorgehen bei der Erarbeitung von &fachmodul; ist transparent und partizipativ. Bereits
+			zu Beginn der Vorarbeiten von &fachmodul; wurden alle Wissenschaftsministerien der
+			Länder, Hochschulen und weitere Organisationen (wie z.B. UniAssist oder die Stiftung für
+			Hochschulzulassung (SfH)) in die Arbeiten einbezogen. Diese Vorarbeiten wurden in einer
+			Standardisierungsstrategie zusammengeführt und mit den Hochschulen, den
+			Wissenschaftsministerien der Länder und weiteren Stakeholdern abgestimmt. Darauf
+			aufbauend wurde ab April 2020 der Standardisierungsbedarf dokumentiert und die
+			Spezifikation erarbeitet, die im November 2020 in einer frühen Version erstmals
+			veröffentlicht wurde.  </para>
 		<para>Seitdem wurden in Standardisierungsmeetings die ersten Anwendungsfälle und Anforderungen an
 			den Datenaustausch zwischen Hochschulen analysiert und der Fokus von &fachmodul;
 			geschärft. <link xlink:href="https://www.xbildung.de/web/events/xhochschule">Weitere
@@ -59,25 +56,22 @@
 				</listitem>
 			</itemizedlist>
 		</para>
-		<para>Beiden Methoden gemeinsam ist die modellgetriebene Spezifikationsentwicklung,
-			transparente Erarbeitung durch Veröffentlichung von Änderungsanmerkungen, der Aspekt der
-			starken Nachnutzung von bereits Bewährtem und die Verwendung von nicht-proprietären,
-			zukunftssicheren und freien Technologien z.B. des W3C Technology Stacks (XML, XSD;
-			Schematron). </para>
-		<para>Die Spezifikation &fachmodul; als Teilmodul des Basismoduls XBildung versucht die
-			Komplexität im Hochschulwesen abzubilden. Unnötige oder gar störende Flexibilität wird
-			zugunsten von Interoperabilität für den Datenaustausch im Hochschulwesen aufgelöst.
-			Dazu ist der Einsatz von abgestimmten harmonisierten Interoperabilitätsartefakten wie
-			gemeinsamen Datenmodellen, Wertelisten und Datentypen notwendig. Es gilt vor dem
-			Hintergrund des Bildungsföderalismus in Deutschland und unter Wahrung der
-			Hochschulautonomie der Grundsatz "So viel Vielfalt wie möglich bei so viel Einheit wie
-			nötig".</para>
+		<para>Beiden Methoden gemeinsam ist die modellgetriebene Spezifikationsentwicklung, transparente
+			Erarbeitung durch Veröffentlichung von Änderungsanmerkungen, die Nachnutzung von bereits
+			Bewährtem und die Verwendung von nicht-proprietären, freien und damit zukunftssicheren
+			Technologien z.B. des W3C Technology Stacks (XML, XSD; Schematron). </para>
+		<para>Die Spezifikation &fachmodul; als Teilmodul des Standards XBildung versucht die Komplexität
+			im Hochschulwesen abzubilden. Unnötige oder gar störende Flexibilität wird zugunsten von
+			Interoperabilität für den Datenaustausch im Hochschulwesen aufgelöst. Dazu ist der
+			Einsatz von abgestimmten Artefakten wie gemeinsamen Datenmodellen, Wertelisten und
+			Datentypen notwendig. Es gilt vor dem Hintergrund des Bildungsföderalismus in
+			Deutschland und unter Wahrung der Hochschulautonomie der Grundsatz "So viel Vielfalt wie
+			möglich bei so viel Einheit wie nötig".</para>
 	</section>
 	<section>
-		<title>Bestandteile</title>
-		<para>Diese Spezifikation besteht aus verschiedenen Artefakten, welche einem URI-Konzept
-			folgend versioniert im Internet erreichbar abgelegt sind. &fachmodul; setzt sich
-			zusammen...</para>
+		<title>Bestandteile des Standards</title>
+		<para>Diese Spezifikation besteht aus verschiedenen Artefakten, die, einem URI-Konzept folgend,
+			versioniert im Internet abgelegt sind. &fachmodul; setzt sich zusammen</para>
 		<itemizedlist>
 			<listitem>
 				<para>aus dem hier vorliegenden <link
@@ -103,8 +97,7 @@
 				<para>
 					<link
 						xlink:href="http://www.&fachmodul_in_uri;.de/def/&fachmodul_in_uri;/&version;/xml/"
-						>XML-Beispielinstanzen</link>
-				</para>
+						>XML-Beispielinstanzen</link>. </para>
 			</listitem>
 		</itemizedlist>
 		<para>Zusätzlich wird erhaltenes Feedback zur Spezifikation auf <link
